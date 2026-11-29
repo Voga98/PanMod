@@ -54,7 +54,8 @@ stopifnot(packageVersion("panmod") == "0.6.2")
 ```r
 install.packages(c("igraph", "ggrepel", "metafor", "patchwork"),
                  repos = "https://cloud.r-project.org")
-source("https://raw.githubusercontent.com/Voga98/PanMod/main/inst/examples/panmod_demo.R")
+source(url("https://api.github.com/repos/Voga98/PanMod/contents/inst/examples/panmod_demo.R?ref=main",
+           method = "libcurl", headers = c(Accept = "application/vnd.github.raw+json")))
 ```
 
 ### 基因集与 Bulk 评分
@@ -99,7 +100,8 @@ plot_score_network(network_scores, min_abs_cor = 0.35, label_mode = "name")
 ```r
 install.packages(c("SeuratObject", "BiocManager"), repos = "https://cloud.r-project.org")
 BiocManager::install("UCell")
-source("https://raw.githubusercontent.com/Voga98/PanMod/main/inst/examples/seurat_demo.R")
+source(url("https://api.github.com/repos/Voga98/PanMod/contents/inst/examples/seurat_demo.R?ref=main",
+           method = "libcurl", headers = c(Accept = "application/vnd.github.raw+json")))
 
 cell_scores$coverage
 as.data.frame(patient_scores)
