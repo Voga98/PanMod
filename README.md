@@ -49,12 +49,12 @@ stopifnot(packageVersion("panmod") == "0.6.2")
 
 主示例模拟 152 名患者。A 有 72 人，B 由两个各 40 人的评估队列组成。脚本用模拟表达、年龄、分期和随访时间跑通 Bulk 评分、A/B 建模、KM、SHAP 和 Meta。设置随机种子后，每次运行都从头生成输入，图表与模型写到当前工作目录的 `demo_results/`。
 
-下方展示两个模拟示例生成的全部 11 张图。[Bulk 评分](#基因集与-bulk-评分) · [Seurat 评分](#seurat-评分) · [模型比较与 KM](#ab-生存建模和四列比较图) · [SHAP 和 Meta](#shap-和多队列-meta)
+下方展示两个模拟示例生成的全部 11 张图。用仓库 `main` 的示例脚本即可搭配安装好的 0.6.2 复现本页。[Bulk 评分](#基因集与-bulk-评分) · [Seurat 评分](#seurat-评分) · [模型比较与 KM](#ab-生存建模和四列比较图) · [SHAP 和 Meta](#shap-和多队列-meta)
 
 ```r
 install.packages(c("igraph", "ggrepel", "metafor", "patchwork"),
                  repos = "https://cloud.r-project.org")
-source(system.file("examples", "panmod_demo.R", package = "panmod", mustWork = TRUE))
+source("https://raw.githubusercontent.com/Voga98/PanMod/main/inst/examples/panmod_demo.R")
 ```
 
 ### 基因集与 Bulk 评分
@@ -70,7 +70,6 @@ only_custom <- modification_sets(builtin = character(), custom = custom)
 scores <- score_bulk(A$expression, gene_sets = sets)
 scores$coverage
 plot_scores(scores, cluster = "both", scale = "percentile")
-plot_score_network(scores, min_abs_cor = 0.30)
 plot_score_distributions(scores)
 ```
 
@@ -78,9 +77,13 @@ Bulk 输入为标准化数值矩阵，行名是 HGNC 符号，列名是样本 ID
 
 ![72 个模拟开发样本的两套内置与两套自定义基因集评分热图](man/figures/score_heatmap.png)
 
-相关网络展示各基因集评分在 72 个开发样本中的相关性。线宽表示相关强度。
+相关网络使用另外 144 个模拟 Bulk 样本。16 个节点对应全部 14 类内置基因集和模板里的两套自定义集。图中展示 Spearman 相关系数绝对值至少为 0.35 的连线，线宽表示相关强度。
 
-![四套基因集评分的相关网络](man/figures/score_network.png)
+```r
+plot_score_network(network_scores, min_abs_cor = 0.35, label_mode = "name")
+```
+
+![144 个模拟样本的 16 节点基因集评分相关网络](man/figures/score_network.png)
 
 四张分布图展示两套内置基因集和两套自定义基因集在开发样本中的评分分布。
 
@@ -91,19 +94,19 @@ Bulk 输入为标准化数值矩阵，行名是 HGNC 符号，列名是样本 ID
 
 ### Seurat 评分
 
-第二个脚本模拟 4 名患者的 48 个细胞，并提供模拟的二维坐标。脚本用 `score_seurat()` 对 RNA `counts` 层逐细胞评分，再用 `aggregate_scores()` 按患者取均值。真实对象若有 log-normalized RNA 层，可改用 `layer = "data"`。真实对象的降维坐标可传给 `plot_embedding()`。
+第二个脚本模拟 8 名患者的 2,400 个细胞，分成 6 个表达谱不同的群。四个面板使用同一份模拟二维坐标，颜色分别显示各基因集的 UCell 分数。脚本用 `score_seurat()` 对 RNA `counts` 层逐细胞评分，再用 `aggregate_scores()` 按患者取均值。真实对象若有 log-normalized RNA 层，可改用 `layer = "data"`，也可将已有的降维坐标传给 `plot_embedding()`。
 
 ```r
 install.packages(c("SeuratObject", "BiocManager"), repos = "https://cloud.r-project.org")
 BiocManager::install("UCell")
-source(system.file("examples", "seurat_demo.R", package = "panmod", mustWork = TRUE))
+source("https://raw.githubusercontent.com/Voga98/PanMod/main/inst/examples/seurat_demo.R")
 
 cell_scores$coverage
 as.data.frame(patient_scores)
 embedding
 ```
 
-![48 个模拟细胞在四套基因集上的 Seurat UCell 评分](man/figures/seurat_embedding.png)
+![2,400 个模拟细胞在四套基因集上的 Seurat UCell 评分](man/figures/seurat_embedding.png)
 
 ### A/B 生存建模和四列比较图
 
