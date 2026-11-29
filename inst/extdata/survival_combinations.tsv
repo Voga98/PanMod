@@ -1,0 +1,118 @@
+id	model	selector	learner
+M001	RSF	None	RSF
+M002	RSF + CoxBoost	RSF	CoxBoost
+M003	RSF + Enet[α=0.1]	RSF	Enet[α=0.1]
+M004	RSF + Enet[α=0.2]	RSF	Enet[α=0.2]
+M005	RSF + Enet[α=0.3]	RSF	Enet[α=0.3]
+M006	RSF + Enet[α=0.4]	RSF	Enet[α=0.4]
+M007	RSF + Enet[α=0.5]	RSF	Enet[α=0.5]
+M008	RSF + Enet[α=0.6]	RSF	Enet[α=0.6]
+M009	RSF + Enet[α=0.7]	RSF	Enet[α=0.7]
+M010	RSF + Enet[α=0.8]	RSF	Enet[α=0.8]
+M011	RSF + Enet[α=0.9]	RSF	Enet[α=0.9]
+M012	RSF + GBM	RSF	GBM
+M013	RSF + Lasso	RSF	Lasso
+M014	RSF + plsRcox	RSF	plsRcox
+M015	RSF + Ridge	RSF	Ridge
+M016	RSF + StepCox[both]	RSF	StepCox[both]
+M017	RSF + StepCox[backward]	RSF	StepCox[backward]
+M018	RSF + StepCox[forward]	RSF	StepCox[forward]
+M019	RSF + SuperPC	RSF	SuperPC
+M020	RSF + survival-SVM	RSF	survival-SVM
+M021	Enet[α=0.1]	None	Enet[α=0.1]
+M022	Enet[α=0.2]	None	Enet[α=0.2]
+M023	Enet[α=0.3]	None	Enet[α=0.3]
+M024	Enet[α=0.4]	None	Enet[α=0.4]
+M025	Enet[α=0.5]	None	Enet[α=0.5]
+M026	Enet[α=0.6]	None	Enet[α=0.6]
+M027	Enet[α=0.7]	None	Enet[α=0.7]
+M028	Enet[α=0.8]	None	Enet[α=0.8]
+M029	Enet[α=0.9]	None	Enet[α=0.9]
+M030	StepCox[both]	None	StepCox[both]
+M031	StepCox[backward]	None	StepCox[backward]
+M032	StepCox[forward]	None	StepCox[forward]
+M033	StepCox[both] + CoxBoost	StepCox[both]	CoxBoost
+M034	StepCox[both] + Enet[α=0.1]	StepCox[both]	Enet[α=0.1]
+M035	StepCox[both] + Enet[α=0.2]	StepCox[both]	Enet[α=0.2]
+M036	StepCox[both] + Enet[α=0.3]	StepCox[both]	Enet[α=0.3]
+M037	StepCox[both] + Enet[α=0.4]	StepCox[both]	Enet[α=0.4]
+M038	StepCox[both] + Enet[α=0.5]	StepCox[both]	Enet[α=0.5]
+M039	StepCox[both] + Enet[α=0.6]	StepCox[both]	Enet[α=0.6]
+M040	StepCox[both] + Enet[α=0.7]	StepCox[both]	Enet[α=0.7]
+M041	StepCox[both] + Enet[α=0.8]	StepCox[both]	Enet[α=0.8]
+M042	StepCox[both] + Enet[α=0.9]	StepCox[both]	Enet[α=0.9]
+M043	StepCox[both] + GBM	StepCox[both]	GBM
+M044	StepCox[both] + Lasso	StepCox[both]	Lasso
+M045	StepCox[both] + plsRcox	StepCox[both]	plsRcox
+M046	StepCox[both] + Ridge	StepCox[both]	Ridge
+M047	StepCox[both] + RSF	StepCox[both]	RSF
+M048	StepCox[both] + SuperPC	StepCox[both]	SuperPC
+M049	StepCox[both] + survival-SVM	StepCox[both]	survival-SVM
+M050	StepCox[backward] + CoxBoost	StepCox[backward]	CoxBoost
+M051	StepCox[backward] + Enet[α=0.1]	StepCox[backward]	Enet[α=0.1]
+M052	StepCox[backward] + Enet[α=0.2]	StepCox[backward]	Enet[α=0.2]
+M053	StepCox[backward] + Enet[α=0.3]	StepCox[backward]	Enet[α=0.3]
+M054	StepCox[backward] + Enet[α=0.4]	StepCox[backward]	Enet[α=0.4]
+M055	StepCox[backward] + Enet[α=0.5]	StepCox[backward]	Enet[α=0.5]
+M056	StepCox[backward] + Enet[α=0.6]	StepCox[backward]	Enet[α=0.6]
+M057	StepCox[backward] + Enet[α=0.7]	StepCox[backward]	Enet[α=0.7]
+M058	StepCox[backward] + Enet[α=0.8]	StepCox[backward]	Enet[α=0.8]
+M059	StepCox[backward] + Enet[α=0.9]	StepCox[backward]	Enet[α=0.9]
+M060	StepCox[backward] + GBM	StepCox[backward]	GBM
+M061	StepCox[backward] + Lasso	StepCox[backward]	Lasso
+M062	StepCox[backward] + plsRcox	StepCox[backward]	plsRcox
+M063	StepCox[backward] + Ridge	StepCox[backward]	Ridge
+M064	StepCox[backward] + RSF	StepCox[backward]	RSF
+M065	StepCox[backward] + SuperPC	StepCox[backward]	SuperPC
+M066	StepCox[backward] + survival-SVM	StepCox[backward]	survival-SVM
+M067	StepCox[forward] + CoxBoost	StepCox[forward]	CoxBoost
+M068	StepCox[forward] + Enet[α=0.1]	StepCox[forward]	Enet[α=0.1]
+M069	StepCox[forward] + Enet[α=0.2]	StepCox[forward]	Enet[α=0.2]
+M070	StepCox[forward] + Enet[α=0.3]	StepCox[forward]	Enet[α=0.3]
+M071	StepCox[forward] + Enet[α=0.4]	StepCox[forward]	Enet[α=0.4]
+M072	StepCox[forward] + Enet[α=0.5]	StepCox[forward]	Enet[α=0.5]
+M073	StepCox[forward] + Enet[α=0.6]	StepCox[forward]	Enet[α=0.6]
+M074	StepCox[forward] + Enet[α=0.7]	StepCox[forward]	Enet[α=0.7]
+M075	StepCox[forward] + Enet[α=0.8]	StepCox[forward]	Enet[α=0.8]
+M076	StepCox[forward] + Enet[α=0.9]	StepCox[forward]	Enet[α=0.9]
+M077	StepCox[forward] + GBM	StepCox[forward]	GBM
+M078	StepCox[forward] + Lasso	StepCox[forward]	Lasso
+M079	StepCox[forward] + plsRcox	StepCox[forward]	plsRcox
+M080	StepCox[forward] + Ridge	StepCox[forward]	Ridge
+M081	StepCox[forward] + RSF	StepCox[forward]	RSF
+M082	StepCox[forward] + SuperPC	StepCox[forward]	SuperPC
+M083	StepCox[forward] + survival-SVM	StepCox[forward]	survival-SVM
+M084	CoxBoost	None	CoxBoost
+M085	CoxBoost + Enet[α=0.1]	CoxBoost	Enet[α=0.1]
+M086	CoxBoost + Enet[α=0.2]	CoxBoost	Enet[α=0.2]
+M087	CoxBoost + Enet[α=0.3]	CoxBoost	Enet[α=0.3]
+M088	CoxBoost + Enet[α=0.4]	CoxBoost	Enet[α=0.4]
+M089	CoxBoost + Enet[α=0.5]	CoxBoost	Enet[α=0.5]
+M090	CoxBoost + Enet[α=0.6]	CoxBoost	Enet[α=0.6]
+M091	CoxBoost + Enet[α=0.7]	CoxBoost	Enet[α=0.7]
+M092	CoxBoost + Enet[α=0.8]	CoxBoost	Enet[α=0.8]
+M093	CoxBoost + Enet[α=0.9]	CoxBoost	Enet[α=0.9]
+M094	CoxBoost + GBM	CoxBoost	GBM
+M095	CoxBoost + Lasso	CoxBoost	Lasso
+M096	CoxBoost + plsRcox	CoxBoost	plsRcox
+M097	CoxBoost + Ridge	CoxBoost	Ridge
+M098	CoxBoost + StepCox[both]	CoxBoost	StepCox[both]
+M099	CoxBoost + StepCox[backward]	CoxBoost	StepCox[backward]
+M100	CoxBoost + StepCox[forward]	CoxBoost	StepCox[forward]
+M101	CoxBoost + SuperPC	CoxBoost	SuperPC
+M102	CoxBoost + survival-SVM	CoxBoost	survival-SVM
+M103	plsRcox	None	plsRcox
+M104	SuperPC	None	SuperPC
+M105	GBM	None	GBM
+M106	survival-SVM	None	survival-SVM
+M107	Ridge	None	Ridge
+M108	Lasso	None	Lasso
+M109	Lasso + CoxBoost	Lasso	CoxBoost
+M110	Lasso + GBM	Lasso	GBM
+M111	Lasso + plsRcox	Lasso	plsRcox
+M112	Lasso + RSF	Lasso	RSF
+M113	Lasso + StepCox[both]	Lasso	StepCox[both]
+M114	Lasso + StepCox[backward]	Lasso	StepCox[backward]
+M115	Lasso + StepCox[forward]	Lasso	StepCox[forward]
+M116	Lasso + SuperPC	Lasso	SuperPC
+M117	Lasso + survival-SVM	Lasso	survival-SVM

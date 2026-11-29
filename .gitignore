@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+/panmod_*.tar.gz
+/demo_results/
+Rplots.pdf

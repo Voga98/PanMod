@@ -1,0 +1,1239 @@
+program	gene	molecule	hgnc_id	direct_source_ids
+Phosphorylation	AAK1	Protein	HGNC:19679	S01
+Phosphorylation	ABL1	Protein	HGNC:76	S01
+Phosphorylation	ABL2	Protein	HGNC:77	S01
+Phosphorylation	ACP1	Protein	HGNC:122	S02
+Phosphorylation	ACP3	Protein	HGNC:125	S02
+Phosphorylation	ACVR1	Protein	HGNC:171	S01
+Phosphorylation	ACVR1B	Protein	HGNC:172	S01
+Phosphorylation	ACVR1C	Protein	HGNC:18123	S01
+Phosphorylation	ACVR2A	Protein	HGNC:173	S01
+Phosphorylation	ACVR2B	Protein	HGNC:174	S01
+Phosphorylation	ACVRL1	Protein	HGNC:175	S01
+Phosphorylation	AKT1	Protein	HGNC:391	S01
+Phosphorylation	AKT2	Protein	HGNC:392	S01
+Phosphorylation	AKT3	Protein	HGNC:393	S01
+Phosphorylation	ALK	Protein	HGNC:427	S01
+Phosphorylation	ALPK1	Protein	HGNC:20917	S01
+Phosphorylation	ALPK2	Protein	HGNC:20565	S01
+Phosphorylation	ALPK3	Protein	HGNC:17574	S01
+Phosphorylation	AMHR2	Protein	HGNC:465	S01
+Phosphorylation	ANKK1	Protein	HGNC:21027	S01
+Phosphorylation	ARAF	Protein	HGNC:646	S01
+Phosphorylation	ATM	Protein	HGNC:795	S01
+Phosphorylation	ATP23	Protein	HGNC:29452	S01
+Phosphorylation	ATR	Protein	HGNC:882	S01
+Phosphorylation	AURKA	Protein	HGNC:11393	S01
+Phosphorylation	AURKB	Protein	HGNC:11390	S01
+Phosphorylation	AURKC	Protein	HGNC:11391	S01
+Phosphorylation	AXL	Protein	HGNC:905	S01
+Phosphorylation	BAZ1B	Protein	HGNC:961	S01
+Phosphorylation	BCKDK	Protein	HGNC:16902	S01、S02
+Phosphorylation	BCR	Protein	HGNC:1014	S01
+Phosphorylation	BLK	Protein	HGNC:1057	S01
+Phosphorylation	BLVRA	Protein	HGNC:1062	S01
+Phosphorylation	BMP2K	Protein	HGNC:18041	S01
+Phosphorylation	BMPR1A	Protein	HGNC:1076	S01
+Phosphorylation	BMPR1B	Protein	HGNC:1077	S01
+Phosphorylation	BMPR2	Protein	HGNC:1078	S01
+Phosphorylation	BMX	Protein	HGNC:1079	S01
+Phosphorylation	BRAF	Protein	HGNC:1097	S01
+Phosphorylation	BRD2	Protein	HGNC:1103	S01
+Phosphorylation	BRD3	Protein	HGNC:1104	S01
+Phosphorylation	BRD4	Protein	HGNC:13575	S01
+Phosphorylation	BRSK1	Protein	HGNC:18994	S01
+Phosphorylation	BRSK2	Protein	HGNC:11405	S01
+Phosphorylation	BTK	Protein	HGNC:1133	S01
+Phosphorylation	BUB1	Protein	HGNC:1148	S01
+Phosphorylation	BUB1B	Protein	HGNC:1149	S01
+Phosphorylation	CAD	Protein	HGNC:1424	S01
+Phosphorylation	CAMK1	Protein	HGNC:1459	S01
+Phosphorylation	CAMK1D	Protein	HGNC:19341	S01
+Phosphorylation	CAMK2A	Protein	HGNC:1460	S01
+Phosphorylation	CAMK2B	Protein	HGNC:1461	S01
+Phosphorylation	CAMK2D	Protein	HGNC:1462	S01
+Phosphorylation	CAMK2G	Protein	HGNC:1463	S01、S02
+Phosphorylation	CAMK4	Protein	HGNC:1464	S01
+Phosphorylation	CAMKK1	Protein	HGNC:1469	S01
+Phosphorylation	CAMKK2	Protein	HGNC:1470	S01
+Phosphorylation	CAMKV	Protein	HGNC:28788	S01
+Phosphorylation	CASK	Protein	HGNC:1497	S01
+Phosphorylation	CCL2	Protein	HGNC:10618	S01
+Phosphorylation	CCL3	Protein	HGNC:10627	S01
+Phosphorylation	CCL5	Protein	HGNC:10632	S01
+Phosphorylation	CCND1	Protein	HGNC:1582	S01
+Phosphorylation	CCND3	Protein	HGNC:1585	S01
+Phosphorylation	CCNK	Protein	HGNC:1596	S01
+Phosphorylation	CDC14A	Protein	HGNC:1718	S02
+Phosphorylation	CDC14B	Protein	HGNC:1719	S02
+Phosphorylation	CDC14C	Protein	HGNC:22427	S02
+Phosphorylation	CDC25A	Protein	HGNC:1725	S02
+Phosphorylation	CDC25B	Protein	HGNC:1726	S02
+Phosphorylation	CDC25C	Protein	HGNC:1727	S02
+Phosphorylation	CDC42BPA	Protein	HGNC:1737	S01
+Phosphorylation	CDC42BPB	Protein	HGNC:1738	S01
+Phosphorylation	CDC42BPG	Protein	HGNC:29829	S01
+Phosphorylation	CDC7	Protein	HGNC:1745	S01
+Phosphorylation	CDK1	Protein	HGNC:1722	S01
+Phosphorylation	CDK10	Protein	HGNC:1770	S01
+Phosphorylation	CDK11A	Protein	HGNC:1730	S01
+Phosphorylation	CDK11B	Protein	HGNC:1729	S01
+Phosphorylation	CDK12	Protein	HGNC:24224	S01
+Phosphorylation	CDK13	Protein	HGNC:1733	S01
+Phosphorylation	CDK14	Protein	HGNC:8883	S01
+Phosphorylation	CDK16	Protein	HGNC:8749	S01
+Phosphorylation	CDK17	Protein	HGNC:8750	S01
+Phosphorylation	CDK18	Protein	HGNC:8751	S01
+Phosphorylation	CDK19	Protein	HGNC:19338	S01
+Phosphorylation	CDK2	Protein	HGNC:1771	S01
+Phosphorylation	CDK20	Protein	HGNC:21420	S01
+Phosphorylation	CDK3	Protein	HGNC:1772	S01
+Phosphorylation	CDK4	Protein	HGNC:1773	S01
+Phosphorylation	CDK5	Protein	HGNC:1774	S01
+Phosphorylation	CDK5R1	Protein	HGNC:1775	S01
+Phosphorylation	CDK6	Protein	HGNC:1777	S01
+Phosphorylation	CDK7	Protein	HGNC:1778	S01
+Phosphorylation	CDK8	Protein	HGNC:1779	S01
+Phosphorylation	CDK9	Protein	HGNC:1780	S01
+Phosphorylation	CDKL1	Protein	HGNC:1781	S01
+Phosphorylation	CDKL2	Protein	HGNC:1782	S01
+Phosphorylation	CDKL3	Protein	HGNC:15483	S01
+Phosphorylation	CDKL4	Protein	HGNC:19287	S01
+Phosphorylation	CDKL5	Protein	HGNC:11411	S01
+Phosphorylation	CDKN3	Protein	HGNC:1791	S02
+Phosphorylation	CHEK1	Protein	HGNC:1925	S01
+Phosphorylation	CHEK2	Protein	HGNC:16627	S01
+Phosphorylation	CHKA	Protein	HGNC:1937	S01
+Phosphorylation	CHUK	Protein	HGNC:1974	S01
+Phosphorylation	CIITA	Protein	HGNC:7067	S01
+Phosphorylation	CILK1	Protein	HGNC:21219	S01
+Phosphorylation	CIT	Protein	HGNC:1985	S01
+Phosphorylation	CLK1	Protein	HGNC:2068	S01
+Phosphorylation	CLK2	Protein	HGNC:2069	S01
+Phosphorylation	CLK3	Protein	HGNC:2071	S01
+Phosphorylation	CLK4	Protein	HGNC:13659	S01
+Phosphorylation	COQ8A	Protein	HGNC:16812	S01
+Phosphorylation	COQ8B	Protein	HGNC:19041	S01
+Phosphorylation	CPNE3	Protein	HGNC:2316	S01
+Phosphorylation	CPPED1	Protein	HGNC:25632	S02
+Phosphorylation	CRIM1	Protein	HGNC:2359	S01
+Phosphorylation	CSF1R	Protein	HGNC:2433	S01
+Phosphorylation	CSK	Protein	HGNC:2444	S01
+Phosphorylation	CSNK1A1	Protein	HGNC:2451	S01
+Phosphorylation	CSNK1A1L	Protein	HGNC:20289	S01
+Phosphorylation	CSNK1D	Protein	HGNC:2452	S01
+Phosphorylation	CSNK1E	Protein	HGNC:2453	S01
+Phosphorylation	CSNK1G1	Protein	HGNC:2454	S01
+Phosphorylation	CSNK1G2	Protein	HGNC:2455	S01
+Phosphorylation	CSNK1G3	Protein	HGNC:2456	S01
+Phosphorylation	CSNK2A1	Protein	HGNC:2457	S01
+Phosphorylation	CSNK2A2	Protein	HGNC:2459	S01
+Phosphorylation	CSNK2A3	Protein	HGNC:2458	S01
+Phosphorylation	CSNK2B	Protein	HGNC:2460	S01
+Phosphorylation	CTDNEP1	Protein	HGNC:19085	S02
+Phosphorylation	CTDP1	Protein	HGNC:2498	S02
+Phosphorylation	CTDSP1	Protein	HGNC:21614	S02
+Phosphorylation	CTDSP2	Protein	HGNC:17077	S02
+Phosphorylation	CTDSPL	Protein	HGNC:16890	S02
+Phosphorylation	CTDSPL2	Protein	HGNC:26936	S02
+Phosphorylation	DAPK1	Protein	HGNC:2674	S01
+Phosphorylation	DAPK2	Protein	HGNC:2675	S01
+Phosphorylation	DAPK3	Protein	HGNC:2676	S01
+Phosphorylation	DCAF1	Protein	HGNC:30911	S01
+Phosphorylation	DCLK1	Protein	HGNC:2700	S01
+Phosphorylation	DCLK2	Protein	HGNC:19002	S01
+Phosphorylation	DDR1	Protein	HGNC:2730	S01
+Phosphorylation	DDR2	Protein	HGNC:2731	S01
+Phosphorylation	DGKQ	Protein	HGNC:2856	S01
+Phosphorylation	DLG1	Protein	HGNC:2900	S02
+Phosphorylation	DMPK	Protein	HGNC:2933	S01
+Phosphorylation	DSTYK	Protein	HGNC:29043	S01
+Phosphorylation	DUSP1	Protein	HGNC:3064	S02
+Phosphorylation	DUSP10	Protein	HGNC:3065	S02
+Phosphorylation	DUSP11	Protein	HGNC:3066	S02
+Phosphorylation	DUSP12	Protein	HGNC:3067	S02
+Phosphorylation	DUSP14	Protein	HGNC:17007	S02
+Phosphorylation	DUSP15	Protein	HGNC:16236	S02
+Phosphorylation	DUSP16	Protein	HGNC:17909	S02
+Phosphorylation	DUSP18	Protein	HGNC:18484	S02
+Phosphorylation	DUSP19	Protein	HGNC:18894	S02
+Phosphorylation	DUSP2	Protein	HGNC:3068	S02
+Phosphorylation	DUSP22	Protein	HGNC:16077	S02
+Phosphorylation	DUSP23	Protein	HGNC:21480	S02
+Phosphorylation	DUSP26	Protein	HGNC:28161	S02
+Phosphorylation	DUSP28	Protein	HGNC:33237	S02
+Phosphorylation	DUSP3	Protein	HGNC:3069	S02
+Phosphorylation	DUSP4	Protein	HGNC:3070	S02
+Phosphorylation	DUSP5	Protein	HGNC:3071	S02
+Phosphorylation	DUSP6	Protein	HGNC:3072	S02
+Phosphorylation	DUSP7	Protein	HGNC:3073	S02
+Phosphorylation	DUSP8	Protein	HGNC:3074	S02
+Phosphorylation	DUSP9	Protein	HGNC:3076	S02
+Phosphorylation	DYRK1A	Protein	HGNC:3091	S01
+Phosphorylation	DYRK1B	Protein	HGNC:3092	S01
+Phosphorylation	DYRK2	Protein	HGNC:3093	S01
+Phosphorylation	DYRK3	Protein	HGNC:3094	S01
+Phosphorylation	DYRK4	Protein	HGNC:3095	S01
+Phosphorylation	EEF2K	Protein	HGNC:24615	S01
+Phosphorylation	EFEMP1	Protein	HGNC:3218	S01
+Phosphorylation	EFNA3	Protein	HGNC:3223	S01
+Phosphorylation	EFNA4	Protein	HGNC:3224	S01
+Phosphorylation	EFNB3	Protein	HGNC:3228	S01
+Phosphorylation	EGFR	Protein	HGNC:3236	S01
+Phosphorylation	EIF2AK1	Protein	HGNC:24921	S01
+Phosphorylation	EIF2AK2	Protein	HGNC:9437	S01
+Phosphorylation	EIF2AK3	Protein	HGNC:3255	S01
+Phosphorylation	EIF2AK4	Protein	HGNC:19687	S01
+Phosphorylation	EPHA1	Protein	HGNC:3385	S01
+Phosphorylation	EPHA10	Protein	HGNC:19987	S01
+Phosphorylation	EPHA2	Protein	HGNC:3386	S01
+Phosphorylation	EPHA3	Protein	HGNC:3387	S01
+Phosphorylation	EPHA4	Protein	HGNC:3388	S01
+Phosphorylation	EPHB1	Protein	HGNC:3392	S01
+Phosphorylation	EPHB2	Protein	HGNC:3393	S01
+Phosphorylation	EPHB3	Protein	HGNC:3394	S01
+Phosphorylation	EPHB4	Protein	HGNC:3395	S01
+Phosphorylation	EPHB6	Protein	HGNC:3396	S01
+Phosphorylation	EPM2A	Protein	HGNC:3413	S02
+Phosphorylation	ERBB2	Protein	HGNC:3430	S01
+Phosphorylation	ERBB3	Protein	HGNC:3431	S01
+Phosphorylation	ERN1	Protein	HGNC:3449	S01
+Phosphorylation	ERN2	Protein	HGNC:16942	S01
+Phosphorylation	EYA1	Protein	HGNC:3519	S02
+Phosphorylation	EYA2	Protein	HGNC:3520	S02
+Phosphorylation	EYA3	Protein	HGNC:3521	S02
+Phosphorylation	EYA4	Protein	HGNC:3522	S02
+Phosphorylation	FAM20C	Protein	HGNC:22140	S01
+Phosphorylation	FASTK	Protein	HGNC:24676	S01
+Phosphorylation	FER	Protein	HGNC:3655	S01
+Phosphorylation	FES	Protein	HGNC:3657	S01
+Phosphorylation	FGFR1	Protein	HGNC:3688	S01
+Phosphorylation	FGFR2	Protein	HGNC:3689	S01
+Phosphorylation	FGFR3	Protein	HGNC:3690	S01
+Phosphorylation	FGFR4	Protein	HGNC:3691	S01
+Phosphorylation	FGFRL1	Protein	HGNC:3693	S01
+Phosphorylation	FGR	Protein	HGNC:3697	S01
+Phosphorylation	FIG4	Protein	HGNC:16873	S02
+Phosphorylation	FJX1	Protein	HGNC:17166	S01
+Phosphorylation	FLT1	Protein	HGNC:3763	S01
+Phosphorylation	FLT3	Protein	HGNC:3765	S01
+Phosphorylation	FLT4	Protein	HGNC:3767	S01
+Phosphorylation	FRK	Protein	HGNC:3955	S01
+Phosphorylation	FYN	Protein	HGNC:4037	S01
+Phosphorylation	GAK	Protein	HGNC:4113	S01
+Phosphorylation	GRK2	Protein	HGNC:289	S01
+Phosphorylation	GRK3	Protein	HGNC:290	S01
+Phosphorylation	GRK4	Protein	HGNC:4543	S01
+Phosphorylation	GRK5	Protein	HGNC:4544	S01
+Phosphorylation	GRK6	Protein	HGNC:4545	S01
+Phosphorylation	GRK7	Protein	HGNC:17031	S01
+Phosphorylation	GSK3A	Protein	HGNC:4616	S01
+Phosphorylation	GSK3B	Protein	HGNC:4617	S01
+Phosphorylation	GUCY2C	Protein	HGNC:4688	S01
+Phosphorylation	GUCY2D	Protein	HGNC:4689	S01
+Phosphorylation	HASPIN	Protein	HGNC:19682	S01
+Phosphorylation	HCK	Protein	HGNC:4840	S01
+Phosphorylation	HIPK1	Protein	HGNC:19006	S01
+Phosphorylation	HIPK2	Protein	HGNC:14402	S01
+Phosphorylation	HIPK3	Protein	HGNC:4915	S01
+Phosphorylation	HIPK4	Protein	HGNC:19007	S01
+Phosphorylation	HTATIP2	Protein	HGNC:16637	S01
+Phosphorylation	HTT	Protein	HGNC:4851	S02
+Phosphorylation	HUNK	Protein	HGNC:13326	S01
+Phosphorylation	IGF1R	Protein	HGNC:5465	S01
+Phosphorylation	IKBKB	Protein	HGNC:5960	S01
+Phosphorylation	IKBKE	Protein	HGNC:14552	S01
+Phosphorylation	ILK	Protein	HGNC:6040	S01
+Phosphorylation	ILKAP	Protein	HGNC:15566	S02
+Phosphorylation	INSR	Protein	HGNC:6091	S01
+Phosphorylation	INSRR	Protein	HGNC:6093	S01
+Phosphorylation	IRAK1	Protein	HGNC:6112	S01
+Phosphorylation	IRAK3	Protein	HGNC:17020	S01
+Phosphorylation	IRAK4	Protein	HGNC:17967	S01
+Phosphorylation	ITK	Protein	HGNC:6171	S01
+Phosphorylation	ITPKA	Protein	HGNC:6178	S01
+Phosphorylation	JAK1	Protein	HGNC:6190	S01
+Phosphorylation	JAK2	Protein	HGNC:6192	S01
+Phosphorylation	JAK3	Protein	HGNC:6193	S01
+Phosphorylation	KALRN	Protein	HGNC:4814	S01
+Phosphorylation	KDR	Protein	HGNC:6307	S01
+Phosphorylation	KIT	Protein	HGNC:6342	S01
+Phosphorylation	KSR1	Protein	HGNC:6465	S01
+Phosphorylation	KSR2	Protein	HGNC:18610	S01
+Phosphorylation	LATS1	Protein	HGNC:6514	S01
+Phosphorylation	LATS2	Protein	HGNC:6515	S01
+Phosphorylation	LCK	Protein	HGNC:6524	S01、S02
+Phosphorylation	LIMK1	Protein	HGNC:6613	S01
+Phosphorylation	LIMK2	Protein	HGNC:6614	S01
+Phosphorylation	LMTK1	Protein	HGNC:21	S01
+Phosphorylation	LMTK2	Protein	HGNC:17880	S01
+Phosphorylation	LMTK3	Protein	HGNC:19295	S01
+Phosphorylation	LRRK1	Protein	HGNC:18608	S01
+Phosphorylation	LRRK2	Protein	HGNC:18618	S01
+Phosphorylation	LTBP1	Protein	HGNC:6714	S01
+Phosphorylation	LTBP4	Protein	HGNC:6717	S01
+Phosphorylation	LTK	Protein	HGNC:6721	S01
+Phosphorylation	LYN	Protein	HGNC:6735	S01
+Phosphorylation	MAK	Protein	HGNC:6816	S01
+Phosphorylation	MAP2K1	Protein	HGNC:6840	S01
+Phosphorylation	MAP2K2	Protein	HGNC:6842	S01
+Phosphorylation	MAP2K3	Protein	HGNC:6843	S01
+Phosphorylation	MAP2K4	Protein	HGNC:6844	S01
+Phosphorylation	MAP2K5	Protein	HGNC:6845	S01
+Phosphorylation	MAP2K6	Protein	HGNC:6846	S01
+Phosphorylation	MAP2K7	Protein	HGNC:6847	S01
+Phosphorylation	MAP3K1	Protein	HGNC:6848	S01
+Phosphorylation	MAP3K10	Protein	HGNC:6849	S01
+Phosphorylation	MAP3K11	Protein	HGNC:6850	S01
+Phosphorylation	MAP3K12	Protein	HGNC:6851	S01
+Phosphorylation	MAP3K13	Protein	HGNC:6852	S01
+Phosphorylation	MAP3K14	Protein	HGNC:6853	S01
+Phosphorylation	MAP3K15	Protein	HGNC:31689	S01
+Phosphorylation	MAP3K19	Protein	HGNC:26249	S01
+Phosphorylation	MAP3K2	Protein	HGNC:6854	S01
+Phosphorylation	MAP3K20	Protein	HGNC:17797	S01
+Phosphorylation	MAP3K21	Protein	HGNC:29798	S01
+Phosphorylation	MAP3K3	Protein	HGNC:6855	S01
+Phosphorylation	MAP3K4	Protein	HGNC:6856	S01
+Phosphorylation	MAP3K5	Protein	HGNC:6857	S01
+Phosphorylation	MAP3K6	Protein	HGNC:6858	S01
+Phosphorylation	MAP3K7	Protein	HGNC:6859	S01
+Phosphorylation	MAP3K8	Protein	HGNC:6860	S01
+Phosphorylation	MAP3K9	Protein	HGNC:6861	S01
+Phosphorylation	MAP4K1	Protein	HGNC:6863	S01
+Phosphorylation	MAP4K2	Protein	HGNC:6864	S01
+Phosphorylation	MAP4K3	Protein	HGNC:6865	S01
+Phosphorylation	MAP4K4	Protein	HGNC:6866	S01
+Phosphorylation	MAP4K5	Protein	HGNC:6867	S01
+Phosphorylation	MAPK1	Protein	HGNC:6871	S01
+Phosphorylation	MAPK10	Protein	HGNC:6872	S01
+Phosphorylation	MAPK11	Protein	HGNC:6873	S01
+Phosphorylation	MAPK12	Protein	HGNC:6874	S01
+Phosphorylation	MAPK13	Protein	HGNC:6875	S01
+Phosphorylation	MAPK14	Protein	HGNC:6876	S01
+Phosphorylation	MAPK15	Protein	HGNC:24667	S01
+Phosphorylation	MAPK3	Protein	HGNC:6877	S01
+Phosphorylation	MAPK6	Protein	HGNC:6879	S01
+Phosphorylation	MAPK7	Protein	HGNC:6880	S01
+Phosphorylation	MAPK8	Protein	HGNC:6881	S01
+Phosphorylation	MAPK9	Protein	HGNC:6886	S01
+Phosphorylation	MAPKAP1	Protein	HGNC:18752	S01
+Phosphorylation	MAPKAPK2	Protein	HGNC:6887	S01
+Phosphorylation	MAPKAPK3	Protein	HGNC:6888	S01
+Phosphorylation	MAPKAPK5	Protein	HGNC:6889	S01
+Phosphorylation	MARK1	Protein	HGNC:6896	S01
+Phosphorylation	MARK2	Protein	HGNC:3332	S01
+Phosphorylation	MARK3	Protein	HGNC:6897	S01
+Phosphorylation	MARK4	Protein	HGNC:13538	S01
+Phosphorylation	MAST1	Protein	HGNC:19034	S01
+Phosphorylation	MAST2	Protein	HGNC:19035	S01
+Phosphorylation	MAST3	Protein	HGNC:19036	S01
+Phosphorylation	MAST4	Protein	HGNC:19037	S01
+Phosphorylation	MASTL	Protein	HGNC:19042	S01
+Phosphorylation	MATK	Protein	HGNC:6906	S01
+Phosphorylation	MDP1	Protein	HGNC:28781	S02
+Phosphorylation	MELK	Protein	HGNC:16870	S01
+Phosphorylation	MERTK	Protein	HGNC:7027	S01
+Phosphorylation	MET	Protein	HGNC:7029	S01
+Phosphorylation	MINK1	Protein	HGNC:17565	S01
+Phosphorylation	MKNK1	Protein	HGNC:7110	S01
+Phosphorylation	MKNK2	Protein	HGNC:7111	S01
+Phosphorylation	MLST8	Protein	HGNC:24825	S01
+Phosphorylation	MMD	Protein	HGNC:7153	S01
+Phosphorylation	MST1R	Protein	HGNC:7381	S01
+Phosphorylation	MTM1	Protein	HGNC:7448	S02
+Phosphorylation	MTMR14	Protein	HGNC:26190	S02
+Phosphorylation	MTMR3	Protein	HGNC:7451	S02
+Phosphorylation	MTMR4	Protein	HGNC:7452	S02
+Phosphorylation	MTMR6	Protein	HGNC:7453	S02
+Phosphorylation	MTMR7	Protein	HGNC:7454	S02
+Phosphorylation	MTOR	Protein	HGNC:3942	S01
+Phosphorylation	MYH3	Protein	HGNC:7573	S02
+Phosphorylation	MYLK	Protein	HGNC:7590	S01
+Phosphorylation	MYLK2	Protein	HGNC:16243	S01
+Phosphorylation	MYLK3	Protein	HGNC:29826	S01
+Phosphorylation	MYLK4	Protein	HGNC:27972	S01
+Phosphorylation	MYO3B	Protein	HGNC:15576	S01
+Phosphorylation	NEK1	Protein	HGNC:7744	S01
+Phosphorylation	NEK10	Protein	HGNC:18592	S01
+Phosphorylation	NEK11	Protein	HGNC:18593	S01
+Phosphorylation	NEK2	Protein	HGNC:7745	S01
+Phosphorylation	NEK3	Protein	HGNC:7746	S01
+Phosphorylation	NEK4	Protein	HGNC:11399	S01
+Phosphorylation	NEK5	Protein	HGNC:7748	S01
+Phosphorylation	NEK6	Protein	HGNC:7749	S01
+Phosphorylation	NEK7	Protein	HGNC:13386	S01
+Phosphorylation	NEK8	Protein	HGNC:13387	S01
+Phosphorylation	NEK9	Protein	HGNC:18591	S01
+Phosphorylation	NIM1K	Protein	HGNC:28646	S01
+Phosphorylation	NLK	Protein	HGNC:29858	S01
+Phosphorylation	NME1	Protein	HGNC:7849	S01
+Phosphorylation	NME2	Protein	HGNC:7850	S01
+Phosphorylation	NME7	Protein	HGNC:20461	S01
+Phosphorylation	NPR1	Protein	HGNC:7943	S01
+Phosphorylation	NPR2	Protein	HGNC:7944	S01
+Phosphorylation	NRBP1	Protein	HGNC:7993	S01
+Phosphorylation	NRBP2	Protein	HGNC:19339	S01
+Phosphorylation	NRP1	Protein	HGNC:8004	S01
+Phosphorylation	NRP2	Protein	HGNC:8005	S01
+Phosphorylation	NTRK1	Protein	HGNC:8031	S01
+Phosphorylation	NTRK2	Protein	HGNC:8032	S01
+Phosphorylation	NTRK3	Protein	HGNC:8033	S01
+Phosphorylation	NUAK1	Protein	HGNC:14311	S01
+Phosphorylation	NUAK2	Protein	HGNC:29558	S01
+Phosphorylation	OBSCN	Protein	HGNC:15719	S01
+Phosphorylation	OXSR1	Protein	HGNC:8508	S01
+Phosphorylation	PAK1	Protein	HGNC:8590	S01
+Phosphorylation	PAK2	Protein	HGNC:8591	S01
+Phosphorylation	PAK4	Protein	HGNC:16059	S01
+Phosphorylation	PAK6	Protein	HGNC:16061	S01
+Phosphorylation	PALD1	Protein	HGNC:23530	S02
+Phosphorylation	PASK	Protein	HGNC:17270	S01
+Phosphorylation	PBK	Protein	HGNC:18282	S01
+Phosphorylation	PCK2	Protein	HGNC:8725	S01
+Phosphorylation	PDGFRA	Protein	HGNC:8803	S01
+Phosphorylation	PDGFRB	Protein	HGNC:8804	S01
+Phosphorylation	PDGFRL	Protein	HGNC:8805	S01
+Phosphorylation	PDIK1L	Protein	HGNC:18981	S01
+Phosphorylation	PDK1	Protein	HGNC:8809	S01
+Phosphorylation	PDK2	Protein	HGNC:8810	S01
+Phosphorylation	PDK3	Protein	HGNC:8811	S01
+Phosphorylation	PDK4	Protein	HGNC:8812	S01
+Phosphorylation	PDP1	Protein	HGNC:9279	S02
+Phosphorylation	PDP2	Protein	HGNC:30263	S02
+Phosphorylation	PDPK1	Protein	HGNC:8816	S01
+Phosphorylation	PDXP	Protein	HGNC:30259	S02
+Phosphorylation	PEAK3	Protein	HGNC:24793	S01
+Phosphorylation	PGAM5	Protein	HGNC:28763	S02
+Phosphorylation	PGK1	Protein	HGNC:8896	S01
+Phosphorylation	PGP	Protein	HGNC:8909	S02
+Phosphorylation	PHKA1	Protein	HGNC:8925	S01
+Phosphorylation	PHKA2	Protein	HGNC:8926	S01
+Phosphorylation	PHKG1	Protein	HGNC:8930	S01
+Phosphorylation	PHKG2	Protein	HGNC:8931	S01
+Phosphorylation	PHLPP1	Protein	HGNC:20610	S02
+Phosphorylation	PHLPP2	Protein	HGNC:29149	S02
+Phosphorylation	PHPT1	Protein	HGNC:30033	S02
+Phosphorylation	PIK3C3	Protein	HGNC:8974	S01
+Phosphorylation	PIK3CA	Protein	HGNC:8975	S01
+Phosphorylation	PIK3CB	Protein	HGNC:8976	S01
+Phosphorylation	PIK3CG	Protein	HGNC:8978	S01
+Phosphorylation	PIK3R4	Protein	HGNC:8982	S01
+Phosphorylation	PIKFYVE	Protein	HGNC:23785	S01
+Phosphorylation	PIM1	Protein	HGNC:8986	S01
+Phosphorylation	PIM2	Protein	HGNC:8987	S01
+Phosphorylation	PIM3	Protein	HGNC:19310	S01
+Phosphorylation	PINK1	Protein	HGNC:14581	S01
+Phosphorylation	PKDCC	Protein	HGNC:25123	S01
+Phosphorylation	PKM	Protein	HGNC:9021	S01
+Phosphorylation	PKMYT1	Protein	HGNC:29650	S01
+Phosphorylation	PKN1	Protein	HGNC:9405	S01
+Phosphorylation	PKN2	Protein	HGNC:9406	S01
+Phosphorylation	PKN3	Protein	HGNC:17999	S01
+Phosphorylation	PLK1	Protein	HGNC:9077	S01
+Phosphorylation	PLK2	Protein	HGNC:19699	S01
+Phosphorylation	PLK3	Protein	HGNC:2154	S01
+Phosphorylation	PLK4	Protein	HGNC:11397	S01
+Phosphorylation	PNCK	Protein	HGNC:13415	S01
+Phosphorylation	PPA1	Protein	HGNC:9226	S02
+Phosphorylation	PPA2	Protein	HGNC:28883	S02
+Phosphorylation	PPEF1	Protein	HGNC:9243	S02
+Phosphorylation	PPM1A	Protein	HGNC:9275	S02
+Phosphorylation	PPM1B	Protein	HGNC:9276	S02
+Phosphorylation	PPM1D	Protein	HGNC:9277	S01、S02
+Phosphorylation	PPM1E	Protein	HGNC:19322	S02
+Phosphorylation	PPM1F	Protein	HGNC:19388	S02
+Phosphorylation	PPM1G	Protein	HGNC:9278	S02
+Phosphorylation	PPM1H	Protein	HGNC:18583	S02
+Phosphorylation	PPM1J	Protein	HGNC:20785	S02
+Phosphorylation	PPM1K	Protein	HGNC:25415	S02
+Phosphorylation	PPM1L	Protein	HGNC:16381	S02
+Phosphorylation	PPM1M	Protein	HGNC:26506	S02
+Phosphorylation	PPM1N	Protein	HGNC:26845	S02
+Phosphorylation	PPP1CA	Protein	HGNC:9281	S02
+Phosphorylation	PPP1CB	Protein	HGNC:9282	S02
+Phosphorylation	PPP1CC	Protein	HGNC:9283	S02
+Phosphorylation	PPP1R3B	Protein	HGNC:14942	S02
+Phosphorylation	PPP1R3C	Protein	HGNC:9293	S02
+Phosphorylation	PPP1R3D	Protein	HGNC:9294	S02
+Phosphorylation	PPP1R3E	Protein	HGNC:14943	S02
+Phosphorylation	PPP1R9B	Protein	HGNC:9298	S01
+Phosphorylation	PPP2CA	Protein	HGNC:9299	S02
+Phosphorylation	PPP2CB	Protein	HGNC:9300	S02
+Phosphorylation	PPP2R1A	Protein	HGNC:9302	S02
+Phosphorylation	PPP2R2A	Protein	HGNC:9304	S02
+Phosphorylation	PPP3CA	Protein	HGNC:9314	S02
+Phosphorylation	PPP3CB	Protein	HGNC:9315	S02
+Phosphorylation	PPP3CC	Protein	HGNC:9316	S02
+Phosphorylation	PPP3R1	Protein	HGNC:9317	S02
+Phosphorylation	PPP4C	Protein	HGNC:9319	S02
+Phosphorylation	PPP4R1	Protein	HGNC:9320	S02
+Phosphorylation	PPP5C	Protein	HGNC:9322	S02
+Phosphorylation	PPP6C	Protein	HGNC:9323	S02
+Phosphorylation	PPTC7	Protein	HGNC:30695	S02
+Phosphorylation	PRKAA1	Protein	HGNC:9376	S01
+Phosphorylation	PRKAA2	Protein	HGNC:9377	S01
+Phosphorylation	PRKAB2	Protein	HGNC:9379	S01
+Phosphorylation	PRKACA	Protein	HGNC:9380	S01
+Phosphorylation	PRKACB	Protein	HGNC:9381	S01
+Phosphorylation	PRKAG1	Protein	HGNC:9385	S01
+Phosphorylation	PRKAG2	Protein	HGNC:9386	S01
+Phosphorylation	PRKCA	Protein	HGNC:9393	S01
+Phosphorylation	PRKCB	Protein	HGNC:9395	S01
+Phosphorylation	PRKCD	Protein	HGNC:9399	S01
+Phosphorylation	PRKCE	Protein	HGNC:9401	S01
+Phosphorylation	PRKCG	Protein	HGNC:9402	S01
+Phosphorylation	PRKCH	Protein	HGNC:9403	S01
+Phosphorylation	PRKCI	Protein	HGNC:9404	S01
+Phosphorylation	PRKCQ	Protein	HGNC:9410	S01
+Phosphorylation	PRKCZ	Protein	HGNC:9412	S01
+Phosphorylation	PRKD1	Protein	HGNC:9407	S01
+Phosphorylation	PRKD2	Protein	HGNC:17293	S01
+Phosphorylation	PRKD3	Protein	HGNC:9408	S01
+Phosphorylation	PRKDC	Protein	HGNC:9413	S01
+Phosphorylation	PRKG1	Protein	HGNC:9414	S01
+Phosphorylation	PRKG2	Protein	HGNC:9416	S01
+Phosphorylation	PRKX	Protein	HGNC:9441	S01
+Phosphorylation	PRP4K	Protein	HGNC:17346	S01
+Phosphorylation	PSKH1	Protein	HGNC:9529	S01
+Phosphorylation	PTEN	Protein	HGNC:9588	S02
+Phosphorylation	PTK2	Protein	HGNC:9611	S01、S02
+Phosphorylation	PTK2B	Protein	HGNC:9612	S01
+Phosphorylation	PTK6	Protein	HGNC:9617	S01
+Phosphorylation	PTK7	Protein	HGNC:9618	S01
+Phosphorylation	PTP4A1	Protein	HGNC:9634	S02
+Phosphorylation	PTP4A2	Protein	HGNC:9635	S02
+Phosphorylation	PTP4A3	Protein	HGNC:9636	S02
+Phosphorylation	PTPA	Protein	HGNC:9308	S02
+Phosphorylation	PTPDC1	Protein	HGNC:30184	S02
+Phosphorylation	PTPMT1	Protein	HGNC:26965	S02
+Phosphorylation	PTPN1	Protein	HGNC:9642	S02
+Phosphorylation	PTPN11	Protein	HGNC:9644	S02
+Phosphorylation	PTPN12	Protein	HGNC:9645	S02
+Phosphorylation	PTPN13	Protein	HGNC:9646	S02
+Phosphorylation	PTPN14	Protein	HGNC:9647	S02
+Phosphorylation	PTPN18	Protein	HGNC:9649	S02
+Phosphorylation	PTPN2	Protein	HGNC:9650	S02
+Phosphorylation	PTPN21	Protein	HGNC:9651	S02
+Phosphorylation	PTPN22	Protein	HGNC:9652	S02
+Phosphorylation	PTPN23	Protein	HGNC:14406	S02
+Phosphorylation	PTPN3	Protein	HGNC:9655	S02
+Phosphorylation	PTPN4	Protein	HGNC:9656	S02
+Phosphorylation	PTPN6	Protein	HGNC:9658	S02
+Phosphorylation	PTPN7	Protein	HGNC:9659	S02
+Phosphorylation	PTPN9	Protein	HGNC:9661	S02
+Phosphorylation	PTPRA	Protein	HGNC:9664	S02
+Phosphorylation	PTPRB	Protein	HGNC:9665	S02
+Phosphorylation	PTPRC	Protein	HGNC:9666	S02
+Phosphorylation	PTPRD	Protein	HGNC:9668	S02
+Phosphorylation	PTPRE	Protein	HGNC:9669	S02
+Phosphorylation	PTPRF	Protein	HGNC:9670	S02
+Phosphorylation	PTPRG	Protein	HGNC:9671	S02
+Phosphorylation	PTPRH	Protein	HGNC:9672	S02
+Phosphorylation	PTPRJ	Protein	HGNC:9673	S02
+Phosphorylation	PTPRK	Protein	HGNC:9674	S02
+Phosphorylation	PTPRM	Protein	HGNC:9675	S02
+Phosphorylation	PTPRN2	Protein	HGNC:9677	S02
+Phosphorylation	PTPRO	Protein	HGNC:9678	S02
+Phosphorylation	PTPRR	Protein	HGNC:9680	S02
+Phosphorylation	PTPRS	Protein	HGNC:9681	S02
+Phosphorylation	PTPRU	Protein	HGNC:9683	S02
+Phosphorylation	RAF1	Protein	HGNC:9829	S01
+Phosphorylation	RASSF2	Protein	HGNC:9883	S01
+Phosphorylation	RET	Protein	HGNC:9967	S01
+Phosphorylation	RICTOR	Protein	HGNC:28611	S01
+Phosphorylation	RIOK1	Protein	HGNC:18656	S01
+Phosphorylation	RIOK2	Protein	HGNC:18999	S01
+Phosphorylation	RIOK3	Protein	HGNC:11451	S01
+Phosphorylation	RIPK1	Protein	HGNC:10019	S01、S02
+Phosphorylation	RIPK2	Protein	HGNC:10020	S01
+Phosphorylation	RIPK3	Protein	HGNC:10021	S01
+Phosphorylation	ROCK1	Protein	HGNC:10251	S01
+Phosphorylation	ROCK2	Protein	HGNC:10252	S01
+Phosphorylation	ROR1	Protein	HGNC:10256	S01
+Phosphorylation	ROR2	Protein	HGNC:10257	S01
+Phosphorylation	RPAP2	Protein	HGNC:25791	S02
+Phosphorylation	RPS6KA1	Protein	HGNC:10430	S01
+Phosphorylation	RPS6KA2	Protein	HGNC:10431	S01
+Phosphorylation	RPS6KA3	Protein	HGNC:10432	S01
+Phosphorylation	RPS6KA4	Protein	HGNC:10433	S01
+Phosphorylation	RPS6KA5	Protein	HGNC:10434	S01
+Phosphorylation	RPS6KB1	Protein	HGNC:10436	S01
+Phosphorylation	RPS6KB2	Protein	HGNC:10437	S01
+Phosphorylation	RPTOR	Protein	HGNC:30287	S01
+Phosphorylation	SBF1	Protein	HGNC:10542	S02
+Phosphorylation	SBK1	Protein	HGNC:17699	S01
+Phosphorylation	SGK1	Protein	HGNC:10810	S01
+Phosphorylation	SGK2	Protein	HGNC:13900	S01
+Phosphorylation	SGK3	Protein	HGNC:10812	S01
+Phosphorylation	SIK1	Protein	HGNC:11142	S01
+Phosphorylation	SIK2	Protein	HGNC:21680	S01
+Phosphorylation	SIK3	Protein	HGNC:29165	S01
+Phosphorylation	SLK	Protein	HGNC:11088	S01
+Phosphorylation	SMG1	Protein	HGNC:30045	S01
+Phosphorylation	SNRK	Protein	HGNC:30598	S01
+Phosphorylation	SOSTDC1	Protein	HGNC:21748	S01
+Phosphorylation	SPEG	Protein	HGNC:16901	S01
+Phosphorylation	SRC	Protein	HGNC:11283	S01
+Phosphorylation	SRPK1	Protein	HGNC:11305	S01
+Phosphorylation	SRPK2	Protein	HGNC:11306	S01
+Phosphorylation	SRPK3	Protein	HGNC:11402	S01
+Phosphorylation	SSH1	Protein	HGNC:30579	S02
+Phosphorylation	SSH2	Protein	HGNC:30580	S02
+Phosphorylation	SSH3	Protein	HGNC:30581	S02
+Phosphorylation	SSU72	Protein	HGNC:25016	S02
+Phosphorylation	STK10	Protein	HGNC:11388	S01
+Phosphorylation	STK11	Protein	HGNC:11389	S01
+Phosphorylation	STK16	Protein	HGNC:11394	S01
+Phosphorylation	STK17A	Protein	HGNC:11395	S01
+Phosphorylation	STK17B	Protein	HGNC:11396	S01
+Phosphorylation	STK24	Protein	HGNC:11403	S01
+Phosphorylation	STK25	Protein	HGNC:11404	S01
+Phosphorylation	STK26	Protein	HGNC:18174	S01
+Phosphorylation	STK3	Protein	HGNC:11406	S01
+Phosphorylation	STK31	Protein	HGNC:11407	S01
+Phosphorylation	STK32B	Protein	HGNC:14217	S01
+Phosphorylation	STK32C	Protein	HGNC:21332	S01
+Phosphorylation	STK33	Protein	HGNC:14568	S01
+Phosphorylation	STK35	Protein	HGNC:16254	S01
+Phosphorylation	STK36	Protein	HGNC:17209	S01
+Phosphorylation	STK38	Protein	HGNC:17847	S01
+Phosphorylation	STK38L	Protein	HGNC:17848	S01
+Phosphorylation	STK39	Protein	HGNC:17717	S01
+Phosphorylation	STK4	Protein	HGNC:11408	S01
+Phosphorylation	STK40	Protein	HGNC:21373	S01
+Phosphorylation	STKLD1	Protein	HGNC:28669	S01
+Phosphorylation	STYK1	Protein	HGNC:18889	S01
+Phosphorylation	SYK	Protein	HGNC:11491	S01
+Phosphorylation	TAB1	Protein	HGNC:18157	S02
+Phosphorylation	TAF1	Protein	HGNC:11535	S01
+Phosphorylation	TAF1L	Protein	HGNC:18056	S01
+Phosphorylation	TAOK1	Protein	HGNC:29259	S01
+Phosphorylation	TAOK2	Protein	HGNC:16835	S01
+Phosphorylation	TAOK3	Protein	HGNC:18133	S01
+Phosphorylation	TBCK	Protein	HGNC:28261	S01
+Phosphorylation	TBK1	Protein	HGNC:11584	S01
+Phosphorylation	TEC	Protein	HGNC:11719	S01
+Phosphorylation	TEK	Protein	HGNC:11724	S01
+Phosphorylation	TESK1	Protein	HGNC:11731	S01
+Phosphorylation	TESK2	Protein	HGNC:11732	S01
+Phosphorylation	TEX14	Protein	HGNC:11737	S01
+Phosphorylation	TGFBR1	Protein	HGNC:11772	S01
+Phosphorylation	TGFBR2	Protein	HGNC:11773	S01
+Phosphorylation	TGFBR3	Protein	HGNC:11774	S01
+Phosphorylation	TIE1	Protein	HGNC:11809	S01
+Phosphorylation	TIMM50	Protein	HGNC:23656	S02
+Phosphorylation	TLK1	Protein	HGNC:11841	S01
+Phosphorylation	TLK2	Protein	HGNC:11842	S01
+Phosphorylation	TNIK	Protein	HGNC:30765	S01
+Phosphorylation	TNK1	Protein	HGNC:11940	S01
+Phosphorylation	TNK2	Protein	HGNC:19297	S01
+Phosphorylation	TNNI3K	Protein	HGNC:19661	S01
+Phosphorylation	TNS2	Protein	HGNC:19737	S02
+Phosphorylation	TOP1	Protein	HGNC:11986	S01
+Phosphorylation	TP53RK	Protein	HGNC:16197	S01
+Phosphorylation	TPTE	Protein	HGNC:12023	S02
+Phosphorylation	TRIM24	Protein	HGNC:11812	S01
+Phosphorylation	TRIM28	Protein	HGNC:16384	S01
+Phosphorylation	TRIO	Protein	HGNC:12303	S01
+Phosphorylation	TRPM6	Protein	HGNC:17995	S01
+Phosphorylation	TRPM7	Protein	HGNC:17994	S01
+Phosphorylation	TSSK3	Protein	HGNC:15473	S01
+Phosphorylation	TSSK4	Protein	HGNC:19825	S01
+Phosphorylation	TSSK6	Protein	HGNC:30410	S01
+Phosphorylation	TTBK2	Protein	HGNC:19141	S01
+Phosphorylation	TTK	Protein	HGNC:12401	S01
+Phosphorylation	TTN	Protein	HGNC:12403	S01
+Phosphorylation	TXK	Protein	HGNC:12434	S01
+Phosphorylation	TYK2	Protein	HGNC:12440	S01
+Phosphorylation	TYRO3	Protein	HGNC:12446	S01
+Phosphorylation	UBASH3B	Protein	HGNC:29884	S02
+Phosphorylation	UBLCP1	Protein	HGNC:28110	S02
+Phosphorylation	UHMK1	Protein	HGNC:19683	S01
+Phosphorylation	ULK1	Protein	HGNC:12558	S01
+Phosphorylation	ULK2	Protein	HGNC:13480	S01
+Phosphorylation	ULK3	Protein	HGNC:19703	S01
+Phosphorylation	VRK1	Protein	HGNC:12718	S01
+Phosphorylation	VRK2	Protein	HGNC:12719	S01
+Phosphorylation	VRK3	Protein	HGNC:18996	S01
+Phosphorylation	WEE1	Protein	HGNC:12761	S01
+Phosphorylation	WEE2	Protein	HGNC:19684	S01
+Phosphorylation	WNK1	Protein	HGNC:14540	S01
+Phosphorylation	WNK2	Protein	HGNC:14542	S01
+Phosphorylation	WNK3	Protein	HGNC:14543	S01
+Phosphorylation	WNK4	Protein	HGNC:14544	S01
+Phosphorylation	YES1	Protein	HGNC:12841	S01
+Phosphorylation	ZAP70	Protein	HGNC:12858	S01
+Ubiquitination	AKTIP	Protein	HGNC:16710	S04
+Ubiquitination	AMFR	Protein	HGNC:463	S04
+Ubiquitination	ANAPC11	Protein	HGNC:14452	S04
+Ubiquitination	ANKIB1	Protein	HGNC:22215	S04
+Ubiquitination	AREL1	Protein	HGNC:20363	S04
+Ubiquitination	ARIH1	Protein	HGNC:689	S04
+Ubiquitination	ARIH2	Protein	HGNC:690	S04
+Ubiquitination	ARK2C	Protein	HGNC:31696	S04
+Ubiquitination	ATG12	Protein	HGNC:588	S04
+Ubiquitination	ATG5	Protein	HGNC:589	S04
+Ubiquitination	BAP1	Protein	HGNC:950	S04
+Ubiquitination	BARD1	Protein	HGNC:952	S04
+Ubiquitination	BFAR	Protein	HGNC:17613	S04
+Ubiquitination	BIRC2	Protein	HGNC:590	S04
+Ubiquitination	BIRC3	Protein	HGNC:591	S04
+Ubiquitination	BIRC6	Protein	HGNC:13516	S04
+Ubiquitination	BRAP	Protein	HGNC:1099	S04
+Ubiquitination	CCNB1IP1	Protein	HGNC:19437	S04
+Ubiquitination	CDC34	Protein	HGNC:1734	S04
+Ubiquitination	CGRRF1	Protein	HGNC:15528	S04
+Ubiquitination	CHFR	Protein	HGNC:20455	S04
+Ubiquitination	CNOT4	Protein	HGNC:7880	S04
+Ubiquitination	COP1	Protein	HGNC:17440	S04
+Ubiquitination	CUL9	Protein	HGNC:15982	S04
+Ubiquitination	CYLD	Protein	HGNC:2584	S04
+Ubiquitination	DDRGK1	Protein	HGNC:16110	S04
+Ubiquitination	DZIP3	Protein	HGNC:30938	S04
+Ubiquitination	EGR2	Protein	HGNC:3239	S04
+Ubiquitination	FANCL	Protein	HGNC:20748	S04
+Ubiquitination	G2E3	Protein	HGNC:20338	S04
+Ubiquitination	GTF2H2	Protein	HGNC:4656	S04
+Ubiquitination	HACE1	Protein	HGNC:21033	S04
+Ubiquitination	HECTD1	Protein	HGNC:20157	S04
+Ubiquitination	HECTD2	Protein	HGNC:26736	S04
+Ubiquitination	HECTD3	Protein	HGNC:26117	S04
+Ubiquitination	HECTD4	Protein	HGNC:26611	S04
+Ubiquitination	HECW1	Protein	HGNC:22195	S04
+Ubiquitination	HECW2	Protein	HGNC:29853	S04
+Ubiquitination	HLTF	Protein	HGNC:11099	S04
+Ubiquitination	HUWE1	Protein	HGNC:30892	S04
+Ubiquitination	IRF2BP1	Protein	HGNC:21728	S04
+Ubiquitination	IRF2BP2	Protein	HGNC:21729	S04
+Ubiquitination	IRF2BPL	Protein	HGNC:14282	S04
+Ubiquitination	ITCH	Protein	HGNC:13890	S04
+Ubiquitination	LNX1	Protein	HGNC:6657	S04
+Ubiquitination	LNX2	Protein	HGNC:20421	S04
+Ubiquitination	LONRF1	Protein	HGNC:26302	S04
+Ubiquitination	LONRF2	Protein	HGNC:24788	S04
+Ubiquitination	LONRF3	Protein	HGNC:21152	S04
+Ubiquitination	LRSAM1	Protein	HGNC:25135	S04
+Ubiquitination	LTN1	Protein	HGNC:13082	S04
+Ubiquitination	MAP3K1	Protein	HGNC:6848	S04
+Ubiquitination	MDM2	Protein	HGNC:6973	S04
+Ubiquitination	MDM4	Protein	HGNC:6974	S04
+Ubiquitination	MGRN1	Protein	HGNC:20254	S04
+Ubiquitination	MIB1	Protein	HGNC:21086	S04
+Ubiquitination	MIB2	Protein	HGNC:30577	S04
+Ubiquitination	MID1	Protein	HGNC:7095	S04
+Ubiquitination	MID2	Protein	HGNC:7096	S04
+Ubiquitination	MINDY1	Protein	HGNC:25648	S04
+Ubiquitination	MINDY2	Protein	HGNC:26954	S04
+Ubiquitination	MINDY3	Protein	HGNC:23578	S04
+Ubiquitination	MINDY4	Protein	HGNC:21916	S04
+Ubiquitination	MKRN1	Protein	HGNC:7112	S04
+Ubiquitination	MKRN2	Protein	HGNC:7113	S04
+Ubiquitination	MKRN3	Protein	HGNC:7114	S04
+Ubiquitination	MNAT1	Protein	HGNC:7181	S04
+Ubiquitination	MSL2	Protein	HGNC:25544	S04
+Ubiquitination	MUL1	Protein	HGNC:25762	S04
+Ubiquitination	MYCBP2	Protein	HGNC:23386	S04
+Ubiquitination	MYLIP	Protein	HGNC:21155	S04
+Ubiquitination	NEDD4	Protein	HGNC:7727	S04
+Ubiquitination	NEDD4L	Protein	HGNC:7728	S04
+Ubiquitination	NEURL1	Protein	HGNC:7761	S04
+Ubiquitination	NEURL1B	Protein	HGNC:35422	S04
+Ubiquitination	NEURL3	Protein	HGNC:25162	S04
+Ubiquitination	NFXL1	Protein	HGNC:18726	S04
+Ubiquitination	NHLRC1	Protein	HGNC:21576	S04
+Ubiquitination	NSMCE1	Protein	HGNC:29897	S04
+Ubiquitination	OBI1	Protein	HGNC:20308	S04
+Ubiquitination	PAN2	Protein	HGNC:20074	S04
+Ubiquitination	PDZRN3	Protein	HGNC:17704	S04
+Ubiquitination	PDZRN4	Protein	HGNC:30552	S04
+Ubiquitination	PEX10	Protein	HGNC:8851	S04
+Ubiquitination	PEX12	Protein	HGNC:8854	S04
+Ubiquitination	PEX2	Protein	HGNC:9717	S04
+Ubiquitination	PHF7	Protein	HGNC:18458	S04
+Ubiquitination	PHRF1	Protein	HGNC:24351	S04
+Ubiquitination	PJA1	Protein	HGNC:16648	S04
+Ubiquitination	PJA2	Protein	HGNC:17481	S04
+Ubiquitination	PML	Protein	HGNC:9113	S04
+Ubiquitination	PRKN	Protein	HGNC:8607	S04
+Ubiquitination	RABGEF1	Protein	HGNC:17676	S04
+Ubiquitination	RAD18	Protein	HGNC:18278	S04
+Ubiquitination	RAG1	Protein	HGNC:9831	S04
+Ubiquitination	RANBP2	Protein	HGNC:9848	S04
+Ubiquitination	RAPSN	Protein	HGNC:9863	S04
+Ubiquitination	RASD2	Protein	HGNC:18229	S04
+Ubiquitination	RBBP6	Protein	HGNC:9889	S04
+Ubiquitination	RBCK1	Protein	HGNC:15864	S04
+Ubiquitination	RBX1	Protein	HGNC:9928	S04
+Ubiquitination	RC3H1	Protein	HGNC:29434	S04
+Ubiquitination	RC3H2	Protein	HGNC:21461	S04
+Ubiquitination	RCHY1	Protein	HGNC:17479	S04
+Ubiquitination	RFFL	Protein	HGNC:24821	S04
+Ubiquitination	RFPL1	Protein	HGNC:9977	S04
+Ubiquitination	RFPL2	Protein	HGNC:9979	S04
+Ubiquitination	RFWD3	Protein	HGNC:25539	S04
+Ubiquitination	RING1	Protein	HGNC:10018	S04
+Ubiquitination	RLIM	Protein	HGNC:13429	S04
+Ubiquitination	RNF10	Protein	HGNC:10055	S04
+Ubiquitination	RNF103	Protein	HGNC:12859	S04
+Ubiquitination	RNF11	Protein	HGNC:10056	S04
+Ubiquitination	RNF111	Protein	HGNC:17384	S04
+Ubiquitination	RNF112	Protein	HGNC:12968	S04
+Ubiquitination	RNF113A	Protein	HGNC:12974	S04
+Ubiquitination	RNF114	Protein	HGNC:13094	S04
+Ubiquitination	RNF115	Protein	HGNC:18154	S04
+Ubiquitination	RNF121	Protein	HGNC:21070	S04
+Ubiquitination	RNF122	Protein	HGNC:21147	S04
+Ubiquitination	RNF123	Protein	HGNC:21148	S04
+Ubiquitination	RNF125	Protein	HGNC:21150	S04
+Ubiquitination	RNF126	Protein	HGNC:21151	S04
+Ubiquitination	RNF13	Protein	HGNC:10057	S04
+Ubiquitination	RNF130	Protein	HGNC:18280	S04
+Ubiquitination	RNF135	Protein	HGNC:21158	S04
+Ubiquitination	RNF138	Protein	HGNC:17765	S04
+Ubiquitination	RNF139	Protein	HGNC:17023	S04
+Ubiquitination	RNF14	Protein	HGNC:10058	S04
+Ubiquitination	RNF141	Protein	HGNC:21159	S04
+Ubiquitination	RNF144A	Protein	HGNC:20457	S04
+Ubiquitination	RNF144B	Protein	HGNC:21578	S04
+Ubiquitination	RNF145	Protein	HGNC:20853	S04
+Ubiquitination	RNF146	Protein	HGNC:21336	S04
+Ubiquitination	RNF149	Protein	HGNC:23137	S04
+Ubiquitination	RNF150	Protein	HGNC:23138	S04
+Ubiquitination	RNF152	Protein	HGNC:26811	S04
+Ubiquitination	RNF157	Protein	HGNC:29402	S04
+Ubiquitination	RNF166	Protein	HGNC:28856	S04
+Ubiquitination	RNF167	Protein	HGNC:24544	S04
+Ubiquitination	RNF168	Protein	HGNC:26661	S04
+Ubiquitination	RNF169	Protein	HGNC:26961	S04
+Ubiquitination	RNF170	Protein	HGNC:25358	S04
+Ubiquitination	RNF175	Protein	HGNC:27735	S04
+Ubiquitination	RNF180	Protein	HGNC:27752	S04
+Ubiquitination	RNF181	Protein	HGNC:28037	S04
+Ubiquitination	RNF182	Protein	HGNC:28522	S04
+Ubiquitination	RNF183	Protein	HGNC:28721	S04
+Ubiquitination	RNF185	Protein	HGNC:26783	S04
+Ubiquitination	RNF187	Protein	HGNC:27146	S04
+Ubiquitination	RNF19A	Protein	HGNC:13432	S04
+Ubiquitination	RNF19B	Protein	HGNC:26886	S04
+Ubiquitination	RNF2	Protein	HGNC:10061	S04
+Ubiquitination	RNF20	Protein	HGNC:10062	S04
+Ubiquitination	RNF207	Protein	HGNC:32947	S04
+Ubiquitination	RNF208	Protein	HGNC:25420	S04
+Ubiquitination	RNF212	Protein	HGNC:27729	S04
+Ubiquitination	RNF213	Protein	HGNC:14539	S04
+Ubiquitination	RNF214	Protein	HGNC:25335	S04
+Ubiquitination	RNF215	Protein	HGNC:33434	S04
+Ubiquitination	RNF216	Protein	HGNC:21698	S04
+Ubiquitination	RNF217	Protein	HGNC:21487	S04
+Ubiquitination	RNF220	Protein	HGNC:25552	S04
+Ubiquitination	RNF222	Protein	HGNC:34517	S04
+Ubiquitination	RNF24	Protein	HGNC:13779	S04
+Ubiquitination	RNF25	Protein	HGNC:14662	S04
+Ubiquitination	RNF26	Protein	HGNC:14646	S04
+Ubiquitination	RNF31	Protein	HGNC:16031	S04
+Ubiquitination	RNF32	Protein	HGNC:17118	S04
+Ubiquitination	RNF34	Protein	HGNC:17297	S04
+Ubiquitination	RNF38	Protein	HGNC:18052	S04
+Ubiquitination	RNF39	Protein	HGNC:18064	S04
+Ubiquitination	RNF4	Protein	HGNC:10067	S04
+Ubiquitination	RNF40	Protein	HGNC:16867	S04
+Ubiquitination	RNF41	Protein	HGNC:18401	S04
+Ubiquitination	RNF43	Protein	HGNC:18505	S04
+Ubiquitination	RNF44	Protein	HGNC:19180	S04
+Ubiquitination	RNF5	Protein	HGNC:10068	S04
+Ubiquitination	RNF6	Protein	HGNC:10069	S04
+Ubiquitination	RNF7	Protein	HGNC:10070	S04
+Ubiquitination	RNF8	Protein	HGNC:10071	S04
+Ubiquitination	RNFT1	Protein	HGNC:30206	S04
+Ubiquitination	RNFT2	Protein	HGNC:25905	S04
+Ubiquitination	RSPRY1	Protein	HGNC:29420	S04
+Ubiquitination	SCAF11	Protein	HGNC:10784	S04
+Ubiquitination	SHPRH	Protein	HGNC:19336	S04
+Ubiquitination	SIAH1	Protein	HGNC:10857	S04
+Ubiquitination	SIAH2	Protein	HGNC:10858	S04
+Ubiquitination	SMURF1	Protein	HGNC:16807	S04
+Ubiquitination	SMURF2	Protein	HGNC:16809	S04
+Ubiquitination	SYVN1	Protein	HGNC:20738	S04
+Ubiquitination	TMEM129	Protein	HGNC:25137	S04
+Ubiquitination	TNFAIP3	Protein	HGNC:11896	S04
+Ubiquitination	TOPORS	Protein	HGNC:21653	S04
+Ubiquitination	TRAF2	Protein	HGNC:12032	S04
+Ubiquitination	TRAF3	Protein	HGNC:12033	S04
+Ubiquitination	TRAF4	Protein	HGNC:12034	S04
+Ubiquitination	TRAF5	Protein	HGNC:12035	S04
+Ubiquitination	TRAF6	Protein	HGNC:12036	S04
+Ubiquitination	TRAF7	Protein	HGNC:20456	S04
+Ubiquitination	TRAIP	Protein	HGNC:30764	S04
+Ubiquitination	TRIM10	Protein	HGNC:10072	S04
+Ubiquitination	TRIM11	Protein	HGNC:16281	S04
+Ubiquitination	TRIM13	Protein	HGNC:9976	S04
+Ubiquitination	TRIM15	Protein	HGNC:16284	S04
+Ubiquitination	TRIM17	Protein	HGNC:13430	S04
+Ubiquitination	TRIM2	Protein	HGNC:15974	S04
+Ubiquitination	TRIM21	Protein	HGNC:11312	S04
+Ubiquitination	TRIM22	Protein	HGNC:16379	S04
+Ubiquitination	TRIM23	Protein	HGNC:660	S04
+Ubiquitination	TRIM24	Protein	HGNC:11812	S04
+Ubiquitination	TRIM25	Protein	HGNC:12932	S04
+Ubiquitination	TRIM26	Protein	HGNC:12962	S04
+Ubiquitination	TRIM27	Protein	HGNC:9975	S04
+Ubiquitination	TRIM28	Protein	HGNC:16384	S04
+Ubiquitination	TRIM3	Protein	HGNC:10064	S04
+Ubiquitination	TRIM32	Protein	HGNC:16380	S04
+Ubiquitination	TRIM33	Protein	HGNC:16290	S04
+Ubiquitination	TRIM34	Protein	HGNC:10063	S04
+Ubiquitination	TRIM35	Protein	HGNC:16285	S04
+Ubiquitination	TRIM36	Protein	HGNC:16280	S04
+Ubiquitination	TRIM37	Protein	HGNC:7523	S04
+Ubiquitination	TRIM38	Protein	HGNC:10059	S04
+Ubiquitination	TRIM39	Protein	HGNC:10065	S04
+Ubiquitination	TRIM4	Protein	HGNC:16275	S04
+Ubiquitination	TRIM41	Protein	HGNC:19013	S04
+Ubiquitination	TRIM45	Protein	HGNC:19018	S04
+Ubiquitination	TRIM46	Protein	HGNC:19019	S04
+Ubiquitination	TRIM47	Protein	HGNC:19020	S04
+Ubiquitination	TRIM5	Protein	HGNC:16276	S04
+Ubiquitination	TRIM50	Protein	HGNC:19017	S04
+Ubiquitination	TRIM52	Protein	HGNC:19024	S04
+Ubiquitination	TRIM54	Protein	HGNC:16008	S04
+Ubiquitination	TRIM55	Protein	HGNC:14215	S04
+Ubiquitination	TRIM56	Protein	HGNC:19028	S04
+Ubiquitination	TRIM58	Protein	HGNC:24150	S04
+Ubiquitination	TRIM59	Protein	HGNC:30834	S04
+Ubiquitination	TRIM6	Protein	HGNC:16277	S04
+Ubiquitination	TRIM61	Protein	HGNC:24339	S04
+Ubiquitination	TRIM62	Protein	HGNC:25574	S04
+Ubiquitination	TRIM65	Protein	HGNC:27316	S04
+Ubiquitination	TRIM67	Protein	HGNC:31859	S04
+Ubiquitination	TRIM68	Protein	HGNC:21161	S04
+Ubiquitination	TRIM69	Protein	HGNC:17857	S04
+Ubiquitination	TRIM7	Protein	HGNC:16278	S04
+Ubiquitination	TRIM72	Protein	HGNC:32671	S04
+Ubiquitination	TRIM74	Protein	HGNC:17453	S04
+Ubiquitination	TRIM8	Protein	HGNC:15579	S04
+Ubiquitination	TRIM9	Protein	HGNC:16288	S04
+Ubiquitination	TRIP12	Protein	HGNC:12306	S04
+Ubiquitination	TTC3	Protein	HGNC:12393	S04
+Ubiquitination	UBA1	Protein	HGNC:12469	S05
+Ubiquitination	UBA6	Protein	HGNC:25581	S05
+Ubiquitination	UBE2A	Protein	HGNC:12472	S04
+Ubiquitination	UBE2B	Protein	HGNC:12473	S04
+Ubiquitination	UBE2C	Protein	HGNC:15937	S04
+Ubiquitination	UBE2D1	Protein	HGNC:12474	S04
+Ubiquitination	UBE2D2	Protein	HGNC:12475	S04
+Ubiquitination	UBE2D3	Protein	HGNC:12476	S04
+Ubiquitination	UBE2D4	Protein	HGNC:21647	S04
+Ubiquitination	UBE2E1	Protein	HGNC:12477	S04
+Ubiquitination	UBE2E2	Protein	HGNC:12478	S04
+Ubiquitination	UBE2E3	Protein	HGNC:12479	S04
+Ubiquitination	UBE2F	Protein	HGNC:12480	S04
+Ubiquitination	UBE2G1	Protein	HGNC:12482	S04
+Ubiquitination	UBE2G2	Protein	HGNC:12483	S04
+Ubiquitination	UBE2H	Protein	HGNC:12484	S04
+Ubiquitination	UBE2I	Protein	HGNC:12485	S04
+Ubiquitination	UBE2J1	Protein	HGNC:17598	S04
+Ubiquitination	UBE2J2	Protein	HGNC:19268	S04
+Ubiquitination	UBE2K	Protein	HGNC:4914	S04
+Ubiquitination	UBE2L3	Protein	HGNC:12488	S04
+Ubiquitination	UBE2L6	Protein	HGNC:12490	S04
+Ubiquitination	UBE2M	Protein	HGNC:12491	S04
+Ubiquitination	UBE2N	Protein	HGNC:12492	S04
+Ubiquitination	UBE2NL	Protein	HGNC:31710	S04
+Ubiquitination	UBE2O	Protein	HGNC:29554	S04
+Ubiquitination	UBE2Q1	Protein	HGNC:15698	S04
+Ubiquitination	UBE2Q2	Protein	HGNC:19248	S04
+Ubiquitination	UBE2QL1	Protein	HGNC:37269	S04
+Ubiquitination	UBE2R2	Protein	HGNC:19907	S04
+Ubiquitination	UBE2S	Protein	HGNC:17895	S04
+Ubiquitination	UBE2T	Protein	HGNC:25009	S04
+Ubiquitination	UBE2V1	Protein	HGNC:12494	S04
+Ubiquitination	UBE2V2	Protein	HGNC:12495	S04
+Ubiquitination	UBE2W	Protein	HGNC:25616	S04
+Ubiquitination	UBE2Z	Protein	HGNC:25847	S04
+Ubiquitination	UBE3A	Protein	HGNC:12496	S04
+Ubiquitination	UBE3B	Protein	HGNC:13478	S04
+Ubiquitination	UBE3C	Protein	HGNC:16803	S04
+Ubiquitination	UBOX5	Protein	HGNC:17777	S04
+Ubiquitination	UBR1	Protein	HGNC:16808	S04
+Ubiquitination	UBR2	Protein	HGNC:21289	S04
+Ubiquitination	UBR3	Protein	HGNC:30467	S04
+Ubiquitination	UBR5	Protein	HGNC:16806	S04
+Ubiquitination	UCHL1	Protein	HGNC:12513	S04
+Ubiquitination	UCHL3	Protein	HGNC:12515	S04
+Ubiquitination	UCHL5	Protein	HGNC:19678	S04
+Ubiquitination	UFL1	Protein	HGNC:23039	S04
+Ubiquitination	UHRF1	Protein	HGNC:12556	S04
+Ubiquitination	UHRF2	Protein	HGNC:12557	S04
+Ubiquitination	UNK	Protein	HGNC:29369	S04
+Ubiquitination	UNKL	Protein	HGNC:14184	S04
+Ubiquitination	USP1	Protein	HGNC:12607	S04
+Ubiquitination	USP10	Protein	HGNC:12608	S04
+Ubiquitination	USP11	Protein	HGNC:12609	S04
+Ubiquitination	USP12	Protein	HGNC:20485	S04
+Ubiquitination	USP13	Protein	HGNC:12611	S04
+Ubiquitination	USP14	Protein	HGNC:12612	S04
+Ubiquitination	USP15	Protein	HGNC:12613	S04
+Ubiquitination	USP16	Protein	HGNC:12614	S04
+Ubiquitination	USP18	Protein	HGNC:12616	S04
+Ubiquitination	USP19	Protein	HGNC:12617	S04
+Ubiquitination	USP2	Protein	HGNC:12618	S04
+Ubiquitination	USP20	Protein	HGNC:12619	S04
+Ubiquitination	USP21	Protein	HGNC:12620	S04
+Ubiquitination	USP22	Protein	HGNC:12621	S04
+Ubiquitination	USP24	Protein	HGNC:12623	S04
+Ubiquitination	USP25	Protein	HGNC:12624	S04
+Ubiquitination	USP27X	Protein	HGNC:13486	S04
+Ubiquitination	USP28	Protein	HGNC:12625	S04
+Ubiquitination	USP3	Protein	HGNC:12626	S04
+Ubiquitination	USP30	Protein	HGNC:20065	S04
+Ubiquitination	USP31	Protein	HGNC:20060	S04
+Ubiquitination	USP32	Protein	HGNC:19143	S04
+Ubiquitination	USP33	Protein	HGNC:20059	S04
+Ubiquitination	USP34	Protein	HGNC:20066	S04
+Ubiquitination	USP35	Protein	HGNC:20061	S04
+Ubiquitination	USP36	Protein	HGNC:20062	S04
+Ubiquitination	USP37	Protein	HGNC:20063	S04
+Ubiquitination	USP38	Protein	HGNC:20067	S04
+Ubiquitination	USP39	Protein	HGNC:20071	S04
+Ubiquitination	USP4	Protein	HGNC:12627	S04
+Ubiquitination	USP40	Protein	HGNC:20069	S04
+Ubiquitination	USP42	Protein	HGNC:20068	S04
+Ubiquitination	USP43	Protein	HGNC:20072	S04
+Ubiquitination	USP44	Protein	HGNC:20064	S04
+Ubiquitination	USP45	Protein	HGNC:20080	S04
+Ubiquitination	USP46	Protein	HGNC:20075	S04
+Ubiquitination	USP47	Protein	HGNC:20076	S04
+Ubiquitination	USP48	Protein	HGNC:18533	S04
+Ubiquitination	USP49	Protein	HGNC:20078	S04
+Ubiquitination	USP5	Protein	HGNC:12628	S04
+Ubiquitination	USP51	Protein	HGNC:23086	S04
+Ubiquitination	USP53	Protein	HGNC:29255	S04
+Ubiquitination	USP54	Protein	HGNC:23513	S04
+Ubiquitination	USP6	Protein	HGNC:12629	S04
+Ubiquitination	USP7	Protein	HGNC:12630	S04
+Ubiquitination	USP8	Protein	HGNC:12631	S04
+Ubiquitination	USP9X	Protein	HGNC:12632	S04
+Ubiquitination	USPL1	Protein	HGNC:20294	S04
+Ubiquitination	VPS11	Protein	HGNC:14583	S04
+Ubiquitination	VPS18	Protein	HGNC:15972	S04
+Ubiquitination	VPS41	Protein	HGNC:12713	S04
+Ubiquitination	VPS8	Protein	HGNC:29122	S04
+Ubiquitination	WWP1	Protein	HGNC:17004	S04
+Ubiquitination	WWP2	Protein	HGNC:16804	S04
+Ubiquitination	XIAP	Protein	HGNC:592	S04
+Ubiquitination	ZFPL1	Protein	HGNC:12868	S04
+Ubiquitination	ZFTRAF1	Protein	HGNC:17806	S04
+Ubiquitination	ZNF451	Protein	HGNC:21091	S04
+Ubiquitination	ZNF598	Protein	HGNC:28079	S04
+Ubiquitination	ZNFX1	Protein	HGNC:29271	S04
+Ubiquitination	ZNRF1	Protein	HGNC:18452	S04
+Ubiquitination	ZNRF2	Protein	HGNC:22316	S04
+Ubiquitination	ZNRF3	Protein	HGNC:18126	S04
+SUMOylation	CBX4	Protein	HGNC:1554	S08
+SUMOylation	PIAS1	Protein	HGNC:2752	S08
+SUMOylation	PIAS2	Protein	HGNC:17311	S08
+SUMOylation	PIAS3	Protein	HGNC:16861	S08
+SUMOylation	PIAS4	Protein	HGNC:17002	S08
+SUMOylation	RANBP2	Protein	HGNC:9848	S08
+SUMOylation	SAE1	Protein	HGNC:30660	S08
+SUMOylation	SENP1	Protein	HGNC:17927	S08
+SUMOylation	SENP2	Protein	HGNC:23116	S08
+SUMOylation	SENP3	Protein	HGNC:17862	S08
+SUMOylation	SENP5	Protein	HGNC:28407	S08
+SUMOylation	SENP6	Protein	HGNC:20944	S08
+SUMOylation	SENP7	Protein	HGNC:30402	S08
+SUMOylation	UBA2	Protein	HGNC:30661	S08
+SUMOylation	UBE2I	Protein	HGNC:12485	S08
+SUMOylation	ZNF451	Protein	HGNC:21091	S08
+Neddylation	COPS5	Protein	HGNC:2240	S09
+Neddylation	DCUN1D1	Protein	HGNC:18184	S09
+Neddylation	NAE1	Protein	HGNC:621	S09
+Neddylation	RBX1	Protein	HGNC:9928	S09
+Neddylation	RNF7	Protein	HGNC:10070	S09
+Neddylation	SENP8	Protein	HGNC:22992	S09
+Neddylation	UBA3	Protein	HGNC:12470	S09
+Neddylation	UBE2F	Protein	HGNC:12480	S09
+Neddylation	UBE2M	Protein	HGNC:12491	S09
+Neddylation	UCHL3	Protein	HGNC:12515	S09
+Lysine acetylation	ATAT1	Protein	HGNC:21186	S42
+Lysine acetylation	CLOCK	Protein	HGNC:2082	S42
+Lysine acetylation	CREBBP	Protein	HGNC:2348	S42
+Lysine acetylation	ELP3	Protein	HGNC:20696	S42
+Lysine acetylation	EP300	Protein	HGNC:3373	S42
+Lysine acetylation	ESCO1	Protein	HGNC:24645	S42
+Lysine acetylation	ESCO2	Protein	HGNC:27230	S42
+Lysine acetylation	GTF3C4	Protein	HGNC:4667	S42
+Lysine acetylation	HAT1	Protein	HGNC:4821	S42
+Lysine acetylation	HDAC1	Protein	HGNC:4852	S42
+Lysine acetylation	HDAC2	Protein	HGNC:4853	S42
+Lysine acetylation	HDAC3	Protein	HGNC:4854	S42
+Lysine acetylation	HDAC8	Protein	HGNC:13315	S42
+Lysine acetylation	KAT2A	Protein	HGNC:4201	S42
+Lysine acetylation	KAT2B	Protein	HGNC:8638	S42
+Lysine acetylation	MCM3AP	Protein	HGNC:6946	S42
+Lysine acetylation	NAA60	Protein	HGNC:25875	S42
+Lysine acetylation	NCOA1	Protein	HGNC:7668	S42
+Lysine acetylation	NCOA2	Protein	HGNC:7669	S42
+Lysine acetylation	NCOA3	Protein	HGNC:7670	S42
+Lysine acetylation	SIRT1	Protein	HGNC:14929	S42
+Lysine acetylation	SIRT2	Protein	HGNC:10886	S42
+Lysine acetylation	SIRT3	Protein	HGNC:14931	S42
+Lysine acetylation	SIRT4	Protein	HGNC:14932	S42
+Lysine acetylation	SIRT5	Protein	HGNC:14933	S42
+Lysine acetylation	SIRT6	Protein	HGNC:14934	S42
+Lysine acetylation	SIRT7	Protein	HGNC:14935	S42
+Lysine acetylation	TAF1	Protein	HGNC:11535	S42
+Histone lysine methylation	ASH1L	Protein	HGNC:19088	S43
+Histone lysine methylation	DOT1L	Protein	HGNC:24948	S43
+Histone lysine methylation	EHMT1	Protein	HGNC:24650	S43
+Histone lysine methylation	EHMT2	Protein	HGNC:14129	S43
+Histone lysine methylation	EZH1	Protein	HGNC:3526	S43
+Histone lysine methylation	EZH2	Protein	HGNC:3527	S43
+Histone lysine methylation	HR	Protein	HGNC:5172	S43
+Histone lysine methylation	JMJD1C	Protein	HGNC:12313	S43
+Histone lysine methylation	KDM1A	Protein	HGNC:29079	S44
+Histone lysine methylation	KDM1B	Protein	HGNC:21577	S44
+Histone lysine methylation	KDM2A	Protein	HGNC:13606	S43、S44
+Histone lysine methylation	KDM2B	Protein	HGNC:13610	S43、S44
+Histone lysine methylation	KDM3A	Protein	HGNC:20815	S43、S44
+Histone lysine methylation	KDM3B	Protein	HGNC:1337	S43、S44
+Histone lysine methylation	KDM4A	Protein	HGNC:22978	S43、S44
+Histone lysine methylation	KDM4B	Protein	HGNC:29136	S43、S44
+Histone lysine methylation	KDM4C	Protein	HGNC:17071	S43、S44
+Histone lysine methylation	KDM4D	Protein	HGNC:25498	S43、S44
+Histone lysine methylation	KDM5A	Protein	HGNC:9886	S43、S44
+Histone lysine methylation	KDM5B	Protein	HGNC:18039	S43、S44
+Histone lysine methylation	KDM5C	Protein	HGNC:11114	S43、S44
+Histone lysine methylation	KDM6A	Protein	HGNC:12637	S43、S44
+Histone lysine methylation	KDM6B	Protein	HGNC:29012	S43、S44
+Histone lysine methylation	KMT2A	Protein	HGNC:7132	S43
+Histone lysine methylation	KMT2C	Protein	HGNC:13726	S43
+Histone lysine methylation	KMT5A	Protein	HGNC:29489	S43
+Histone lysine methylation	KMT5B	Protein	HGNC:24283	S43
+Histone lysine methylation	KMT5C	Protein	HGNC:28405	S43
+Histone lysine methylation	NSD1	Protein	HGNC:14234	S43
+Histone lysine methylation	NSD2	Protein	HGNC:12766	S43
+Histone lysine methylation	NSD3	Protein	HGNC:12767	S43
+Histone lysine methylation	SETD1A	Protein	HGNC:29010	S43
+Histone lysine methylation	SETD1B	Protein	HGNC:29187	S43
+Histone lysine methylation	SETD2	Protein	HGNC:18420	S43
+Histone lysine methylation	SETDB1	Protein	HGNC:10761	S43
+Histone lysine methylation	SETDB2	Protein	HGNC:20263	S43
+Histone lysine methylation	SUV39H1	Protein	HGNC:11479	S43
+Histone lysine methylation	SUV39H2	Protein	HGNC:17287	S43
+S-palmitoylation	ABHD17A	Protein	HGNC:28756	S45
+S-palmitoylation	ABHD17B	Protein	HGNC:24278	S45
+S-palmitoylation	ABHD17C	Protein	HGNC:26925	S45
+S-palmitoylation	LYPLA1	Protein	HGNC:6737	S45
+S-palmitoylation	LYPLA2	Protein	HGNC:6738	S45
+S-palmitoylation	LYPLAL1	Protein	HGNC:20440	S45
+S-palmitoylation	PPT1	Protein	HGNC:9325	S45
+S-palmitoylation	ZDHHC1	Protein	HGNC:17916	S45
+S-palmitoylation	ZDHHC11	Protein	HGNC:19158	S45
+S-palmitoylation	ZDHHC12	Protein	HGNC:19159	S45
+S-palmitoylation	ZDHHC13	Protein	HGNC:18413	S45
+S-palmitoylation	ZDHHC14	Protein	HGNC:20341	S45
+S-palmitoylation	ZDHHC15	Protein	HGNC:20342	S45
+S-palmitoylation	ZDHHC16	Protein	HGNC:20714	S45
+S-palmitoylation	ZDHHC17	Protein	HGNC:18412	S45
+S-palmitoylation	ZDHHC18	Protein	HGNC:20712	S45
+S-palmitoylation	ZDHHC19	Protein	HGNC:20713	S45
+S-palmitoylation	ZDHHC2	Protein	HGNC:18469	S45
+S-palmitoylation	ZDHHC20	Protein	HGNC:20749	S45
+S-palmitoylation	ZDHHC21	Protein	HGNC:20750	S45
+S-palmitoylation	ZDHHC23	Protein	HGNC:28654	S45
+S-palmitoylation	ZDHHC24	Protein	HGNC:27387	S45
+S-palmitoylation	ZDHHC3	Protein	HGNC:18470	S45
+S-palmitoylation	ZDHHC4	Protein	HGNC:18471	S45
+S-palmitoylation	ZDHHC5	Protein	HGNC:18472	S45
+S-palmitoylation	ZDHHC6	Protein	HGNC:19160	S45
+S-palmitoylation	ZDHHC7	Protein	HGNC:18459	S45
+S-palmitoylation	ZDHHC8	Protein	HGNC:18474	S45
+S-palmitoylation	ZDHHC9	Protein	HGNC:18475	S45
+Mucin-type O-GalNAc	GALNT1	Protein	HGNC:4123	S46
+Mucin-type O-GalNAc	GALNT10	Protein	HGNC:19873	S46
+Mucin-type O-GalNAc	GALNT11	Protein	HGNC:19875	S46
+Mucin-type O-GalNAc	GALNT12	Protein	HGNC:19877	S46
+Mucin-type O-GalNAc	GALNT14	Protein	HGNC:22946	S46
+Mucin-type O-GalNAc	GALNT15	Protein	HGNC:21531	S46
+Mucin-type O-GalNAc	GALNT16	Protein	HGNC:23233	S46
+Mucin-type O-GalNAc	GALNT17	Protein	HGNC:16347	S46
+Mucin-type O-GalNAc	GALNT18	Protein	HGNC:30488	S46
+Mucin-type O-GalNAc	GALNT2	Protein	HGNC:4124	S46
+Mucin-type O-GalNAc	GALNT3	Protein	HGNC:4125	S46
+Mucin-type O-GalNAc	GALNT4	Protein	HGNC:4126	S46
+Mucin-type O-GalNAc	GALNT5	Protein	HGNC:4127	S46
+Mucin-type O-GalNAc	GALNT6	Protein	HGNC:4128	S46
+Mucin-type O-GalNAc	GALNT7	Protein	HGNC:4129	S46
+Mucin-type O-GalNAc	GALNT8	Protein	HGNC:4130	S46
+Mucin-type O-GalNAc	GALNT9	Protein	HGNC:4131	S46
+Mucin-type O-GalNAc	GALNTL6	Protein	HGNC:33844	S46
+ADP-ribosylation	ADPRH	Protein	HGNC:269	S13
+ADP-ribosylation	ADPRS	Protein	HGNC:21304	S13
+ADP-ribosylation	HPF1	Protein	HGNC:26051	S13
+ADP-ribosylation	MACROD1	Protein	HGNC:29598	S13
+ADP-ribosylation	MACROD2	Protein	HGNC:16126	S13
+ADP-ribosylation	OARD1	Protein	HGNC:21257	S13
+ADP-ribosylation	PARG	Protein	HGNC:8605	S13
+ADP-ribosylation	PARP1	Protein	HGNC:270	S13
+ADP-ribosylation	PARP10	Protein	HGNC:25895	S13
+ADP-ribosylation	PARP11	Protein	HGNC:1186	S13
+ADP-ribosylation	PARP12	Protein	HGNC:21919	S13
+ADP-ribosylation	PARP14	Protein	HGNC:29232	S13
+ADP-ribosylation	PARP15	Protein	HGNC:26876	S13
+ADP-ribosylation	PARP16	Protein	HGNC:26040	S13
+ADP-ribosylation	PARP2	Protein	HGNC:272	S13
+ADP-ribosylation	PARP3	Protein	HGNC:273	S13
+ADP-ribosylation	PARP4	Protein	HGNC:271	S13
+ADP-ribosylation	PARP6	Protein	HGNC:26921	S13
+ADP-ribosylation	PARP8	Protein	HGNC:26124	S13
+ADP-ribosylation	TIPARP	Protein	HGNC:23696	S13
+ADP-ribosylation	TNKS	Protein	HGNC:11941	S13
+ADP-ribosylation	TNKS2	Protein	HGNC:15677	S13
+DNA 5mC	DNMT1	DNA	HGNC:2976	S14
+DNA 5mC	DNMT3A	DNA	HGNC:2978	S14
+DNA 5mC	DNMT3B	DNA	HGNC:2979	S14
+DNA 5mC	TET1	DNA	HGNC:29484	S15
+DNA 5mC	TET2	DNA	HGNC:25941	S15
+DNA 5mC	TET3	DNA	HGNC:28313	S15
+RNA m6A	ALKBH5	RNA	HGNC:25996	S63
+RNA m6A	FTO	RNA	HGNC:24678	S63
+RNA m6A	METTL14	RNA	HGNC:29330	S63
+RNA m6A	METTL16	RNA	HGNC:28484	S63
+RNA m6A	METTL3	RNA	HGNC:17563	S63
+RNA m6A	METTL5	RNA	HGNC:25006	S63
+RNA m6A	RBM15	RNA	HGNC:14959	S63
+RNA m6A	RBM15B	RNA	HGNC:24303	S63
+RNA m6A	VIRMA	RNA	HGNC:24500	S63
+RNA m6A	WTAP	RNA	HGNC:16846	S63
+RNA m6A	YTHDC1	RNA	HGNC:30626	S63
+RNA m6A	YTHDC2	RNA	HGNC:24721	S63
+RNA m6A	YTHDF1	RNA	HGNC:15867	S63
+RNA m6A	YTHDF2	RNA	HGNC:31675	S63
+RNA m6A	YTHDF3	RNA	HGNC:26465	S63
+RNA m6A	ZC3H13	RNA	HGNC:20368	S63
+RNA m6A	ZCCHC4	RNA	HGNC:22917	S63
+RNA m5C	ALYREF	RNA	HGNC:19071	S64
+RNA m5C	NOP2	RNA	HGNC:7867	S64
+RNA m5C	NSUN2	RNA	HGNC:25994	S64
+RNA m5C	NSUN3	RNA	HGNC:26208	S64
+RNA m5C	NSUN4	RNA	HGNC:31802	S64
+RNA m5C	NSUN5	RNA	HGNC:16385	S64
+RNA m5C	NSUN6	RNA	HGNC:23529	S64
+RNA m5C	TRDMT1	RNA	HGNC:2977	S64
+RNA m5C	YBX1	RNA	HGNC:8014	S64
+RNA m1A	ALKBH1	RNA	HGNC:17911	S65
+RNA m1A	ALKBH3	RNA	HGNC:30141	S65
+RNA m1A	RRP8	RNA	HGNC:29030	S65
+RNA m1A	TRMT10B	RNA	HGNC:26454	S65
+RNA m1A	TRMT10C	RNA	HGNC:26022	S65
+RNA m1A	TRMT6	RNA	HGNC:20900	S65
+RNA m1A	TRMT61A	RNA	HGNC:23790	S65
+RNA m1A	TRMT61B	RNA	HGNC:26070	S65
+Lactylation	AARS1	Protein	HGNC:20	S16
+Lactylation	AARS2	Protein	HGNC:21022	S16
+Lactylation	EP300	Protein	HGNC:3373	S18
+Lactylation	HDAC1	Protein	HGNC:4852	S17
+Lactylation	HDAC2	Protein	HGNC:4853	S17
+Lactylation	HDAC3	Protein	HGNC:4854	S17

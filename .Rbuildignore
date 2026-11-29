@@ -1,0 +1,6 @@
+^\.gitignore$
+^LICENSE\.md$
+^demo_results$
+^panmod_[0-9.]+\.tar\.gz$
+^[^.]+\.Rcheck$
+^Rplots\.pdf$

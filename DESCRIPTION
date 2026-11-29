@@ -1,0 +1,23 @@
+Package: panmod
+Type: Package
+Title: Modification Regulator Expression Programs and Survival Modelling
+Version: 0.6.2
+Authors@R: c(
+    person("zhang", email = "15328236888@163.com", role = "cre"),
+    person("浙江中医药大学张光霁课题组", role = c("aut", "cph")))
+Description: Scores selected modification regulator gene sets and user-defined
+    signatures in bulk expression matrices or Seurat objects and visualizes
+    the scores with clustered heatmaps, networks and distributions. Searches
+    regularized Cox, horizon-weighted logistic, and native survival-learning
+    combinations in one supplied development dataset with assessment in a
+    second dataset. Explains frozen survival scores with Shapley values and
+    combines study-specific hazard ratios in meta-analysis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+URL: https://github.com/Voga98/PanMod
+BugReports: https://github.com/Voga98/PanMod/issues
+Depends: R (>= 4.2.0)
+Imports: ggplot2, glmnet, grDevices, grid, methods, parallel, rlang, stats,
+    survival, utils, withr
+Suggests: CoxBoost, gbm, ggrepel, igraph, kernelshap, metafor (>= 4.0-0), patchwork, plsRcox, randomForestSRC,
+    SeuratObject (>= 5.0.0), superpc, survivalsvm, UCell (>= 2.12.0)
