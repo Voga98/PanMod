@@ -49,6 +49,8 @@ stopifnot(packageVersion("panmod") == "0.6.2")
 
 主示例模拟 152 名患者。A 有 72 人，B 由两个各 40 人的评估队列组成。脚本用模拟表达、年龄、分期和随访时间跑通 Bulk 评分、A/B 建模、KM、SHAP 和 Meta。设置随机种子后，每次运行都从头生成输入，图表与模型写到当前工作目录的 `demo_results/`。
 
+下方展示两个模拟示例生成的全部 11 张图。[Bulk 评分](#基因集与-bulk-评分) · [Seurat 评分](#seurat-评分) · [模型比较与 KM](#ab-生存建模和四列比较图) · [SHAP 和 Meta](#shap-和多队列-meta)
+
 ```r
 install.packages(c("igraph", "ggrepel", "metafor", "patchwork"),
                  repos = "https://cloud.r-project.org")
@@ -68,11 +70,24 @@ only_custom <- modification_sets(builtin = character(), custom = custom)
 scores <- score_bulk(A$expression, gene_sets = sets)
 scores$coverage
 plot_scores(scores, cluster = "both", scale = "percentile")
+plot_score_network(scores, min_abs_cor = 0.30)
+plot_score_distributions(scores)
 ```
 
 Bulk 输入为标准化数值矩阵，行名是 HGNC 符号，列名是样本 ID。可用 `as.data.frame(scores)` 提取样本表，用 `plot_score_network(scores)` 画相关网络，用 `plot_score_distributions(scores)` 获取逐集分布图。
 
 ![72 个模拟开发样本的两套内置与两套自定义基因集评分热图](man/figures/score_heatmap.png)
+
+相关网络展示各基因集评分在 72 个开发样本中的相关性。线宽表示相关强度。
+
+![四套基因集评分的相关网络](man/figures/score_network.png)
+
+四张分布图展示两套内置基因集和两套自定义基因集在开发样本中的评分分布。
+
+| 内置基因集 | 自定义基因集 |
+| --- | --- |
+| ![RNA m6A 评分分布](man/figures/distribution_rna_m6a.png) | ![Panel A 评分分布](man/figures/distribution_panel_a.png) |
+| ![Lactylation 评分分布](man/figures/distribution_lactylation.png) | ![Panel B 评分分布](man/figures/distribution_panel_b.png) |
 
 ### Seurat 评分
 
@@ -87,6 +102,8 @@ cell_scores$coverage
 as.data.frame(patient_scores)
 embedding
 ```
+
+![48 个模拟细胞在四套基因集上的 Seurat UCell 评分](man/figures/seurat_embedding.png)
 
 ### A/B 生存建模和四列比较图
 
@@ -119,8 +136,14 @@ A 用于选模、拟合和确定高低风险截点，B 评估冻结模型。比�
 ```r
 model <- readRDS("demo_results/model.rds")
 shap <- explain_survival(model, B$expression, B$data, background = A)
-plot_shap(shap)
+plot_shap(shap, top = 8L)
+```
 
+SHAP 图显示 B 队列中各变量对风险分数的贡献。每个点对应一名患者在该变量上的贡献，颜色表示变量的相对取值。
+
+![模拟评估队列风险分数的 SHAP 蜂群图](man/figures/shap.png)
+
+```r
 evaluation <- evaluate_survival(model, B$expression, B$data, cohort = "study")
 meta <- meta_survival(evaluation, type = "continuous")
 meta$cohorts
